@@ -293,12 +293,18 @@ section[id] { scroll-margin-top: 5rem; }
 .journey, .skills { border-top: 1px solid var(--line); }
 
 .section-title {
-  margin-bottom: 2rem;
-  font: 500 0.8rem/1 var(--mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--soft);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 750;
+  letter-spacing: -0.04em;
 }
+/* the short line under a section title */
+.section-lead {
+  max-width: 40rem;
+  margin-top: 0.9rem;
+  color: var(--soft);
+  font-size: clamp(1.05rem, 1.6vw, 1.15rem);
+}
+.section-head { margin-bottom: clamp(2rem, 4vw, 3rem); }
 
 /* ---------- Project cards ---------- */
 .card {
@@ -448,11 +454,10 @@ section[id] { scroll-margin-top: 5rem; }
 
 /* ---------- Production systems & research grid ---------- */
 .work-subhead {
-  margin: 3.5rem 0 1.5rem;
-  font: 500 0.8rem/1 var(--mono);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--soft);
+  margin: clamp(3.5rem, 7vw, 5rem) 0 1.5rem;
+  font-size: clamp(1.4rem, 2.6vw, 1.75rem);
+  font-weight: 720;
+  letter-spacing: -0.03em;
 }
 
 .mini-grid {
@@ -532,11 +537,10 @@ section[id] { scroll-margin-top: 5rem; }
 .skill-group .tags { margin-top: 1rem; gap: 0.45rem; }
 
 /* ---------- The road (journey) ---------- */
-.journey-intro { max-width: 44rem; color: var(--soft); font-size: 1.12rem; }
 .journey-hint { display: none; color: var(--dim); }
 .js .journey-hint { display: inline; }
 
-.road { position: relative; margin-top: 3rem; }
+.road { position: relative; margin-top: 1.5rem; }
 
 /* The winding road is drawn by the script; without it the stops are a plain list. */
 .road-svg { display: none; }
@@ -638,7 +642,7 @@ section[id] { scroll-margin-top: 5rem; }
 
 /* Wide screens: every stop has its own place and spacing, and its text sits on the side away from the road. */
 @media (min-width: 60rem) {
-  .road { margin-top: 4rem; }
+  .road { margin-top: 2rem; }
   .js .stop { --gap: 2.75rem; --text: 25rem; padding: 0; }
   .js .stop:nth-child(1) { --x: 36%; min-height: 6.5rem; }
   .js .stop:nth-child(2) { --x: 61%; min-height: 8.5rem; }
