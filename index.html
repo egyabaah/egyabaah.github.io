@@ -281,7 +281,7 @@
               team of four.
             </p>
             <ul class="points">
-              <li>A daily job that scores staff retention and deletes old data after 30 days, as GDPR
+              <li>A daily job that scores customer retention and deletes old data after 30 days, as GDPR
                 requires.</li>
               <li>Internal messaging where each site only sees its own conversations.</li>
             </ul>
@@ -772,6 +772,7 @@
 
       road.classList.add("is-ready");
       if (still) road.classList.add("is-still");
+      if (stops[0]) stops[0].classList.add("is-seen");
       draw();
       window.addEventListener("scroll", onScroll, { passive: true });
       if (window.ResizeObserver) new ResizeObserver(draw).observe(road);
