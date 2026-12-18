@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emmanuel Gyabaah</title>
+  <meta name="description" content="Emmanuel Gyabaah: mobile apps and tools built around large language models. Three projects, each with what I did and what it showed.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <h1>Emmanuel Gyabaah</h1>
+    <p class="tagline">Mobile apps and tools built around large language models</p>
+    <nav aria-label="Profiles">
+      <ul class="links">
+        <li><a href="https://github.com/egyabaah">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/egyabaah">LinkedIn</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+      <!-- DRAFT bio: edit before publishing. -->
+      <p>
+        I build mobile apps in React Native and tools that put large language models to work.
+        I like checking what software actually does: I measure results, write the limits down
+        and say who built what.
+      </p>
+      <p>
+        Below are three projects: Voicen, a reading app I built alone and published, and two
+        team projects from courses at TUM. For those I describe my own part and credit
+        the rest of the team.
+      </p>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+
+      <!-- 1. android-gui-agent -->
+      <article class="project" aria-labelledby="p-agent">
+        <div class="project-text">
+          <h3 id="p-agent">Android GUI agent on AndroidWorld</h3>
+          <p class="meta">Team of five · TUM course project, October 2026, then my extension · Python, Anthropic API, Android emulator</p>
+
+          <h4>The problem</h4>
+          <p>
+            A vision-language model operates real Android apps: each step it reads the screen,
+            picks one action and the harness carries it out. When the agent says it's done,
+            AndroidWorld's official verifier scores the episode, and every
+            episode is screen-recorded.
+          </p>
+
+          <h4>What I did</h4>
+          <p class="credit">
+            Felix Apel built the agent loop and the harness and ran the course study. My part:
+          </p>
+          <ul>
+            <li><strong>During the course:</strong> agent memory (a transcript of the model's own
+              earlier answers, a progress list and prompt caching) and a completion gate that checks
+              a “done” claim against the screen elements it cites; a trajectory dump for
+              reading episodes step by step.</li>
+            <li><strong>After the course:</strong>
+              <ul>
+            <li>Two harder tasks: <code>OsmAndTrack</code>, the
+              task with AndroidWorld's highest complexity score, and a two-app expense task.</li>
+            <li>A separate budget for harmless refusals, so a stale screen or invalid answer no longer
+              uses up the 3 error slots.</li>
+            <li>Live-screen fixes, such as telling the model when the device drops accents from
+              typed text, and naming unlabeled buttons by their view ID. That one came from local
+              <code>qwen3-vl</code> runs on Ollama that stalled on such buttons.</li>
+            <li>App skills for OsmAnd and Pro Expense, plus a guard that won't start a run when
+              OsmAnd's offline map is missing.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <h4>Result</h4>
+          <ul>
+            <li>Course study, Series 3: 24 of 24 verifier-scored episodes passed (Series 2: 23 of 24).
+              The one changed outcome can't be credited to a single change, and the study
+              showed no advantage for the agent variant that checks its own expectations.</li>
+            <li>Development runs on two randomly drawn fresh seeds: 17 of 19 scored episodes
+              passed across five tasks. These are small checks, not a frozen series.</li>
+            <li>Two OsmAnd episodes passed that the old error budget would have stopped.</li>
+          </ul>
+
+          <p class="project-links">
+            <!-- TODO: confirm the URL once the repository is public. -->
+            <a href="https://github.com/egyabaah/android-gui-agent">Repository</a>
+          </p>
+        </div>
+        <figure class="project-media project-media--tall">
+          <picture>
+            <source srcset="assets/android-gui-agent-still.png" media="(prefers-reduced-motion: reduce)">
+            <img src="assets/android-gui-agent.gif" width="300" height="667" loading="lazy" decoding="async"
+                 alt="The agent opens Markor on an Android emulator, names a new file, types the note text and saves it.">
+          </picture>
+          <figcaption>MarkorCreateNote, seed 203: passed in 8 steps (46 s), shown at 2.5× speed.</figcaption>
+        </figure>
+      </article>
+
+      <!-- 2. Voicen -->
+      <article class="project" aria-labelledby="p-voicen">
+        <div class="project-text">
+          <h3 id="p-voicen">
+            <img class="app-icon" src="assets/voicen-icon.png" width="40" height="40" alt="">
+            Voicen
+          </h3>
+          <p class="meta">Solo project · July 2024 to 2026 · Expo, React Native, TypeScript</p>
+
+          <h4>The problem</h4>
+          <p>
+            Listening to PDFs and other documents on a phone, with the current word highlighted as
+            it is read, and the library still working offline.
+          </p>
+
+          <h4>What I did</h4>
+          <p class="credit">I designed and built the app on my own:</p>
+          <ul>
+            <li>A playback engine that switches between on-device speech and cloud audio, with
+              background playback, lock-screen controls and the next five sentences prefetched.</li>
+            <li>PDF.js running inside a WebView, behind a promise-based message bridge, with
+              documents loaded in chunks and old pages evicted from memory.</li>
+            <li>Offline-first storage (WatermelonDB, MMKV, Redux Toolkit) with Supabase sync.</li>
+            <li>Native work: custom Expo config plugins, patches such as Android 16's 64 KB
+              memory-page alignment for ML Kit, and forks of the TTS and FFmpeg libraries it uses.</li>
+            <li>On-device text recognition with ML Kit, for scanned pages.</li>
+          </ul>
+
+          <h4>Result</h4>
+          <p>
+            Published on Google Play and the App Store (version 0.6.0), with about 690 commits
+            since July 2024.
+          </p>
+
+          <p class="project-links">
+            <a href="https://play.google.com/store/apps/details?id=com.manny.voicen">Google Play</a>
+            <!-- TODO: add the App Store link. -->
+            <!-- TODO: confirm the URL once the repository is public. -->
+            <a href="https://github.com/egyabaah/voicen">Repository</a>
+          </p>
+        </div>
+      </article>
+
+      <!-- 3. LLM evaluator -->
+      <article class="project" aria-labelledby="p-eval">
+        <div class="project-text">
+          <h3 id="p-eval">LLM evaluator for antibiotic stewardship</h3>
+          <p class="meta">Team project · TUM Generative AI course, 2026 · Python Flask, React, TypeScript</p>
+
+          <h4>The problem</h4>
+          <p>
+            Can language models make one narrow clinical call: whether to stop antibiotics, based
+            on procalcitonin (PCT) levels? And how do you compare models fairly without sending patient
+            identifiers to a model provider?
+          </p>
+
+          <h4>What I did</h4>
+          <p class="credit">
+            I built most of the platform and worked on the prompt team. Teammates, including
+            Hamza Ben Yaacoub, wrote the synthetic benchmark cases and prompts and built the
+            clinician dashboard and PCT history views.
+          </p>
+          <ul>
+            <li>A Flask backend and a React + Vite frontend, with SQLite storage.</li>
+            <li>Adapters for OpenAI, Anthropic and Gemini that share one structured-output schema.</li>
+            <li>A local privacy gateway (Microsoft Presidio) that replaces identifiers before any
+              prompt is built, and refuses to send anything when its model is missing.</li>
+            <li>Scoring: deterministic checks (action label, PCT arithmetic, valid JSON) plus an
+              optional LLM judge, with human review overrides stored separately.</li>
+            <li>Prompt variants, written with the prompt team.</li>
+          </ul>
+
+          <h4>Result</h4>
+          <p>
+            A working research prototype that compares models case by case on synthetic data.
+            It is not clinically validated and must not be used with real patient data.
+          </p>
+
+          <p class="project-links">
+            <!-- TODO: confirm the URL once the repository is public. -->
+            <a href="https://github.com/egyabaah/llm-evaluator-for-pct">Repository</a>
+          </p>
+        </div>
+        <figure class="project-media">
+          <img src="assets/llm-evaluator.jpg" width="1440" height="900" loading="lazy" decoding="async"
+               alt="Evaluation run page: three models (Gemini, GPT-4o, Claude) side by side on one synthetic case, each with rubric scores for action label, PCT interpretation, clinical reasoning and safety.">
+          <figcaption>Comparing three models on one synthetic case with the scoring rubric.</figcaption>
+        </figure>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <a href="https://github.com/egyabaah">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/egyabaah">LinkedIn</a>
+    </p>
+    <p class="small">Plain HTML and CSS. No cookies, no tracking.</p>
+  </footer>
+</body>
+</html>
