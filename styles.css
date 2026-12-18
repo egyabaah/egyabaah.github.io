@@ -1,3 +1,13 @@
+/* Heading typeface: Fraunces (SIL Open Font License, assets/fonts/OFL-Fraunces.txt),
+   trimmed to weights 600-800 and Latin characters, served from this site. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("assets/fonts/fraunces-heading.woff2") format("woff2");
+  font-weight: 600 800;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ---------- Tokens ---------- */
 :root {
   --bg: #0e0d0c;
@@ -10,6 +20,7 @@
   --accent: #ff8a4c;
   --wrap: 72rem;
   --radius: 20px;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: ui-sans-serif, system-ui, -apple-system, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   color-scheme: dark;
 }
@@ -675,3 +686,17 @@ section[id] { scroll-margin-top: 5rem; }
 
 /* ---------- Footer ---------- */
 .footer { padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--line); color: var(--soft); font-size: 0.88rem; }
+
+/* ---------- Heading typeface ---------- */
+.hero h1,
+.section-title,
+.work-subhead,
+.card h3,
+.mini-card h4,
+.stop-panel h3,
+.contact-box h2 {
+  font-family: var(--display);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+.hero h1 { font-weight: 680; letter-spacing: -0.025em; }

@@ -6,6 +6,10 @@ framework, no cookies, no tracking. A little inline JavaScript runs the light/da
 email link. Without JavaScript, or with reduced motion turned on, the timeline shows everything
 at once, and without JavaScript the email shows as `name [at] domain`.
 
+Headings use [Fraunces](https://github.com/googlefonts/fraunces) (SIL Open Font License, see
+`assets/fonts/OFL-Fraunces.txt`), served from this site rather than a font service. The file is
+trimmed to weights 600–800 and Latin characters (30 KB).
+
 ## Preview locally
 
 ```bash
