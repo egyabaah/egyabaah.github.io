@@ -248,6 +248,28 @@ section[id] { scroll-margin-top: 5rem; }
 
 .dim { color: var(--dim); }
 
+/* Photo: a small portrait above the text on phones, beside it on wide screens */
+.hero-grid { display: flex; flex-direction: column; }
+.hero-photo {
+  order: -1;
+  display: block;
+  width: 7.5rem;
+  height: auto;
+  margin-bottom: 1.75rem;
+  border-radius: 18px;
+  background: var(--raise);
+}
+@media (min-width: 60rem) {
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);
+    align-items: center;
+    gap: 4rem;
+  }
+  .hero-photo { order: 0; grid-column: 2; grid-row: 1; width: 100%; margin: 0; border-radius: var(--radius); }
+  .hero-text { grid-column: 1; grid-row: 1; }
+}
+
 .lead {
   max-width: 40rem;
   margin-top: 1.5rem;
