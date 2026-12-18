@@ -301,6 +301,42 @@
               <div><dt>0.62 vs 0.60</dt><dd>AUC: metadata vs video content</dd></div>
             </dl>
           </article>
+
+          <article class="mini-card" id="airline" aria-labelledby="p-airline">
+            <p class="card-meta">Team project, TUM · Dec 2025 – Jan 2026</p>
+            <h4 id="p-airline">Which airline passengers leave unhappy?</h4>
+            <p class="mini-summary">
+              Five models trained on about 130,000 passenger survey answers to predict who leaves
+              dissatisfied, and which services matter most. My first real machine learning project.
+            </p>
+            <ul class="points">
+              <li>Did the data exploration, including a multicollinearity check, and replaced our
+                manual preprocessing with a scikit-learn pipeline.</li>
+              <li>Built the random forest, the best of the five models, and fixed our neural network.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>0.994</dt><dd>ROC-AUC for the random forest</dd></div>
+            </dl>
+          </article>
+
+          <article class="mini-card" id="tinygpt" aria-labelledby="p-tinygpt">
+            <p class="card-meta">Personal project · Sep – Dec 2026</p>
+            <h4 id="p-tinygpt">TinyGPT, from a single neuron up</h4>
+            <p class="mini-summary">
+              My code-along to Andrej Karpathy's videos: from one neuron worked out by hand to a
+              small GPT that writes in the style of Shakespeare.
+            </p>
+            <ul class="points">
+              <li>Wrote backpropagation by hand for a neuron and a small network, checked the
+                gradients, then rebuilt it all in PyTorch.</li>
+              <li>Built a 110,000-parameter GPT from attention up and trained it on Shakespeare's
+                plays.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>4.30 → 1.89</dt><dd>validation loss over 3,000 training steps</dd></div>
+            </dl>
+            <!-- TODO: add the code link once public (local repo: nanoGPT) -->
+          </article>
         </div>
       </div>
     </section>
@@ -347,8 +383,10 @@
                 <p class="stop-when">Sep 2019 – Aug 2023 · Accra</p>
                 <h3>B.Sc. Business Administration (Accounting)</h3>
                 <p>
-                  Graduated with a 3.69 / 4.00 GPA (1.3 in German grades). Along the way I took
-                  Harvard's CS50x and Duke's Java course, and started building apps.
+                  Graduated with a 3.69 / 4.00 GPA (1.3 in German grades). Along the way I taught
+                  myself to code. Python came first, through MIT's 6.00.1x introduction to
+                  programming, which I audited on edX. Then came Harvard's CS50x and Duke's Java
+                  course.
                 </p>
               </div>
             </li>
@@ -362,8 +400,9 @@
                 <p class="stop-when">Mar 2022 – Oct 2024 · Founder &amp; developer</p>
                 <h3>My first app with real users</h3>
                 <p>
-                  A study app for students at my own university. It reached 50,000+ downloads and
-                  taught me what happens when real people use your code on old phones.
+                  It started as a small Python grade predictor that ran in the command line. It grew
+                  into a study app for students at my own university, reached 50,000+ downloads,
+                  and taught me what happens when real people use your code on old phones.
                   <a href="#ugpartner">More about it ↑</a>
                 </p>
               </div>
@@ -393,9 +432,12 @@
                 <p class="stop-when">Apr 2025 – Mar 2028 (expected) · Heilbronn, Germany</p>
                 <h3>M.Sc. Management &amp; Digital Technology</h3>
                 <p>
-                  Current grade 1.3. The courses I've leaned into: transformers and LLMs, agentic AI,
-                  generative AI and deep learning. I also joined the TUM Venture Lab Student Tech Track.
+                  A master's that mixes management with technology. Current grade 1.3. In my first
+                  semester I went deeper into Python in a Python and advanced data science course:
+                  pandas, NumPy and the classical machine learning models, ending in
+                  <a href="#airline">a team project on airline passenger satisfaction</a>.
                 </p>
+                <p>I'm also in the TUM Venture Lab Student Tech Track.</p>
               </div>
             </li>
             <li class="stop">
@@ -417,11 +459,20 @@
               <button class="stop-btn" type="button" id="stop-projects-btn">
                 <span class="stop-dot" aria-hidden="true"></span>
                 <span class="stop-year">2026</span>
-                <span class="stop-name">A year of projects</span>
+                <span class="stop-name">Deep into AI</span>
               </button>
               <div class="stop-panel" id="stop-projects" role="region" aria-labelledby="stop-projects-btn">
-                <p class="stop-when">2026 · Team projects at TUM</p>
-                <h3>Four projects, mostly with AI</h3>
+                <p class="stop-when">2026 · Courses and team projects at TUM</p>
+                <h3>Learning how the models work, then building with them</h3>
+                <p>
+                  This year my courses took me from CNNs, RNNs and LSTMs up to transformers, and
+                  then into how language models are built: pretraining, fine-tuning, reinforcement
+                  learning and distillation. To really understand it, I
+                  worked through Andrej Karpathy's neural network videos and wrote the code along
+                  with him, up to <a href="#tinygpt">a small GPT of my own</a>, the way I first
+                  learned to program. Alongside that, I worked on four
+                  team projects:
+                </p>
                 <ul class="stop-list">
                   <li><a href="#pct">PCT evaluator</a>, with Thermo Fisher Scientific (July)</li>
                   <li><a href="#youtube">YouTube performance study</a> (September)</li>
