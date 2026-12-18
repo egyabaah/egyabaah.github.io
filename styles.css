@@ -11,6 +11,10 @@
   --wrap: 72rem;
   --radius: 20px;
   --sans: ui-sans-serif, system-ui, -apple-system, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --badge-team: rgba(96, 165, 250, 0.15);   --badge-team-fg: #93c5fd;
+  --badge-solo: rgba(74, 222, 128, 0.13);   --badge-solo-fg: #86efac;
+  --badge-founder: rgba(251, 191, 36, 0.14); --badge-founder-fg: #fcd34d;
+  --badge-study: rgba(192, 132, 252, 0.16); --badge-study-fg: #d8b4fe;
   color-scheme: dark;
 }
 
@@ -24,6 +28,10 @@
   --soft: #525252;
   --dim: #8a8a8a;
   --accent: #c2410c;
+  --badge-team: #e8effd;    --badge-team-fg: #1d4ed8;
+  --badge-solo: #e6f4ea;    --badge-solo-fg: #15803d;
+  --badge-founder: #fdf1d6; --badge-founder-fg: #92400e;
+  --badge-study: #f2e9fd;   --badge-study-fg: #7e22ce;
   color-scheme: light;
 }
 
@@ -37,6 +45,10 @@
     --soft: #525252;
     --dim: #8a8a8a;
     --accent: #c2410c;
+    --badge-team: #e8effd;    --badge-team-fg: #1d4ed8;
+    --badge-solo: #e6f4ea;    --badge-solo-fg: #15803d;
+    --badge-founder: #fdf1d6; --badge-founder-fg: #92400e;
+    --badge-study: #f2e9fd;   --badge-study-fg: #7e22ce;
     color-scheme: light;
   }
 }
@@ -385,19 +397,29 @@ section[id] { scroll-margin-top: 5rem; }
 
 .card-body { padding: clamp(1.5rem, 4vw, 2.5rem); }
 
-.card-meta { color: var(--soft); font-size: 0.9rem; }
-
-.card h3 { margin-top: 0.5rem; font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 720; }
-
-.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem; padding: 0; list-style: none; }
-.tags li {
-  padding: 0.2rem 0.65rem;
-  border: 1px solid var(--line);
+/* Type badge (Team project, Solo project...) above the title, details below it */
+.badge {
+  display: block;
+  width: fit-content;
+  margin-bottom: 0.9rem;
+  padding: 0.35rem 0.85rem;
   border-radius: 999px;
-  color: var(--soft);
-  font-size: 0.8rem;
-  font-weight: 550;
+  font-size: 0.86rem;
+  font-weight: 650;
+  line-height: 1.3;
 }
+.badge-team    { background: var(--badge-team);    color: var(--badge-team-fg); }
+.badge-solo    { background: var(--badge-solo);    color: var(--badge-solo-fg); }
+.badge-founder { background: var(--badge-founder); color: var(--badge-founder-fg); }
+.badge-study   { background: var(--badge-study);   color: var(--badge-study-fg); }
+
+.card-meta { margin-top: 0.4rem; color: var(--soft); font-size: 0.95rem; }
+
+.card h3 { margin-top: 0; font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 720; }
+
+.tags { display: flex; flex-wrap: wrap; margin-top: 0.85rem; padding: 0; list-style: none; color: var(--dim); font-size: 0.88rem; }
+.tags li { white-space: nowrap; }
+.tags li:not(:last-child)::after { content: "·"; margin: 0 0.5rem; }
 
 .summary { margin-top: 1.25rem; font-size: 1.05rem; }
 
@@ -505,7 +527,7 @@ section[id] { scroll-margin-top: 5rem; }
 }
 
 .mini-card h4 {
-  margin-top: 0.45rem;
+  margin-top: 0;
   font-size: clamp(1.25rem, 2.2vw, 1.45rem);
   font-weight: 720;
   line-height: 1.2;
