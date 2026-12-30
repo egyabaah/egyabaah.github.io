@@ -298,19 +298,16 @@
             <p class="card-meta">TUM · Sep 2026 – present</p>
             <ul class="tags" aria-label="Stack"><li>Django</li><li>Flask</li><li>PostgreSQL</li><li>Docker</li></ul>
             <p class="mini-summary">
-              Two new modules for a company's live operations platform, used at six sites. Built in a
-              team of four.
+              Two new modules for a company's live operations platform. Built in a team of four.
             </p>
             <ul class="points">
-              <li>A member traffic light that flags members who stop coming, based on their weekly
-                visits. Its data is deleted 30 days after a membership ends, under the firm's GDPR
-                retention policy.</li>
-              <li>Moved its calculation out of the page and into a nightly worker that saves each day's
-                result and only replays the past week.</li>
+              <li>A view that flags customers who may be about to leave.</li>
+              <li>Moved its calculation out of the page and into a nightly worker, so the page only
+                reads saved results.</li>
               <li>Internal messaging where each site only sees its own conversations.</li>
             </ul>
             <dl class="metrics-row">
-              <div><dt>19 s → 0.03 s</dt><dd>traffic-light page load, on test data</dd></div>
+              <div><dt>19 s → 0.03 s</dt><dd>page load time, on test data</dd></div>
             </dl>
           </article>
 
