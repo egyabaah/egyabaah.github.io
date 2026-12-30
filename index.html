@@ -4,204 +4,816 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emmanuel Gyabaah</title>
-  <meta name="description" content="Emmanuel Gyabaah: mobile apps and tools built around large language models. Three projects, each with what I did and what it showed.">
-  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Emmanuel Gyabaah, software engineer and M.Sc. student at TUM. I've shipped mobile apps with 50,000+ downloads and now build AI agents and LLM evaluation tools.">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0e0d0c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Emmanuel Gyabaah">
+  <meta property="og:description" content="Software engineer and M.Sc. student at TUM. Mobile apps with 50,000+ downloads, AI agents and LLM evaluation tools.">
+  <meta property="og:url" content="https://egyabaah.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Emmanuel Gyabaah">
+  <meta name="twitter:description" content="Software engineer and M.Sc. student at TUM. Mobile apps with 50,000+ downloads, AI agents and LLM evaluation tools.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2f2f0'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%230c0d10'%3EEG%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    // Mark that JavaScript runs, and apply a saved theme before the page paints so it doesn't flash.
+    document.documentElement.classList.add("js");
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <h1>Emmanuel Gyabaah</h1>
-    <p class="tagline">Mobile apps and tools built around large language models</p>
-    <nav aria-label="Profiles">
-      <ul class="links">
-        <li><a href="https://github.com/egyabaah">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/egyabaah">LinkedIn</a></li>
-      </ul>
-    </nav>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Emmanuel Gyabaah, back to top">
+        <span class="brand-mark" aria-hidden="true">EG</span>
+        <span class="brand-name">Emmanuel Gyabaah</span>
+      </a>
+      <div class="nav-right">
+        <nav id="site-nav" class="nav-menu" aria-label="Main">
+          <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#journey">Journey</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a class="nav-cta" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-controls">
+          <button class="theme-toggle" type="button" aria-label="Switch to light mode">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+            <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"/>
+            </svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6l-12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
   </header>
 
   <main id="main">
-    <section aria-labelledby="about-heading">
-      <h2 id="about-heading">About</h2>
-      <!-- DRAFT bio: edit before publishing. -->
-      <p>
-        I build mobile apps in React Native and tools that put large language models to work.
-        I like checking what software actually does: I measure results, write the limits down
-        and say who built what.
-      </p>
-      <p>
-        Below are three projects: Voicen, a reading app I built alone and published, and two
-        team projects from courses at TUM. For those I describe my own part and credit
-        the rest of the team.
-      </p>
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+        <p class="hello">Hi, I'm Emmanuel.</p>
+        <h1 id="hero-title">
+          I make apps people use, <span class="dim">and these days, agents that use apps.</span>
+        </h1>
+        <p class="lead">
+          I've shipped two mobile apps of my own. The first, a study app for students in Ghana,
+          passed 50,000 downloads. Now I'm doing a master's at TUM and building AI agents,
+          tools for testing language models, and the web systems around them.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See my work <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-ghost" href="https://github.com/egyabaah" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/egyabaah" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+        </div>
+        <picture class="hero-photo">
+          <source media="(max-width: 59.99rem)" srcset="assets/emmanuel-face.jpg" width="240" height="240">
+          <img src="assets/emmanuel.jpg" width="720" height="900" alt="Portrait of Emmanuel Gyabaah">
+        </picture>
+      </div>
     </section>
 
-    <section aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
+    <!-- Work -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="work-title" class="section-title">Selected work</h2>
+          <p class="section-lead">The projects I'd most like to talk about, and what I did on each.</p>
+        </div>
 
-      <!-- 1. android-gui-agent -->
-      <article class="project" aria-labelledby="p-agent">
-        <div class="project-text">
-          <h3 id="p-agent">Android GUI agent on AndroidWorld</h3>
-          <p class="meta">Team of five · TUM course project, October 2026, then my extension · Python, Anthropic API, Android emulator</p>
-
-          <h4>The problem</h4>
-          <p>
-            A vision-language model operates real Android apps: each step it reads the screen,
-            picks one action and the harness carries it out. When the agent says it's done,
-            AndroidWorld's official verifier scores the episode, and every
-            episode is screen-recorded.
-          </p>
-
-          <h4>What I did</h4>
-          <p class="credit">
-            Felix Apel built the agent loop and the harness and ran the course study. My part:
-          </p>
-          <ul>
-            <li><strong>During the course:</strong> agent memory (a transcript of the model's own
-              earlier answers, a progress list and prompt caching) and a completion gate that checks
-              a “done” claim against the screen elements it cites; a trajectory dump for
-              reading episodes step by step.</li>
-            <li><strong>After the course:</strong>
-              <ul>
-            <li>Two harder tasks: <code>OsmAndTrack</code>, the
-              task with AndroidWorld's highest complexity score, and a two-app expense task.</li>
-            <li>A separate budget for harmless refusals, so a stale screen or invalid answer no longer
-              uses up the 3 error slots.</li>
-            <li>Live-screen fixes, such as telling the model when the device drops accents from
-              typed text, and naming unlabeled buttons by their view ID. That one came from local
-              <code>qwen3-vl</code> runs on Ollama that stalled on such buttons.</li>
-            <li>App skills for OsmAnd and Pro Expense, plus a guard that won't start a run when
-              OsmAnd's offline map is missing.</li>
+        <!-- 1. PCT evaluator -->
+        <article class="card card-wide" id="pct" aria-labelledby="p-pct">
+          <div class="card-media media-pct">
+            <figure>
+              <video class="demo-video" src="assets/pct-walkthrough.mp4" poster="assets/pct-walkthrough-poster.jpg"
+                     width="900" height="564" autoplay muted loop playsinline preload="metadata"
+                     aria-label="Walkthrough of the PCT evaluator: entering a free-text case, the privacy check catching identifiers, the clinical result, three models compared on the same case, and a reviewer override."></video>
+              <figcaption>A case goes in, identifiers get caught, three models get scored. Synthetic data only.</figcaption>
+            </figure>
+          </div>
+          <div class="card-body">
+            <div class="card-main">
+              <p class="badge badge-team">Team project</p>
+              <h3 id="p-pct">PCT Stewardship LLM Evaluator</h3>
+              <p class="card-meta">TUM × Thermo Fisher Scientific · Jul 2026</p>
+              <ul class="tags" aria-label="Stack">
+                <li>Flask</li><li>React</li><li>TypeScript</li><li>Docker</li><li>Presidio</li>
               </ul>
+              <p class="summary">
+                Doctors use a blood marker called procalcitonin (PCT) to decide when a patient can
+                stop taking antibiotics. This tool gives the same made-up patient case to GPT, Claude
+                and Gemini, then scores each answer against expert labels and a second model acting
+                as judge. A doctor can overrule any score. The project was picked for
+                RETHINK.MITTELSTAND 2026.
+              </p>
+            </div>
+            <div class="card-side">
+              <h4>Contributions</h4>
+              <ul class="points">
+                <li>Co-led the build in a team of seven: the Flask backend, the React frontend, and the code that gets
+                  three different model APIs to answer in one format.</li>
+                <li>Built the privacy filter. Names, dates and record numbers are removed on our own
+                  server before a case reaches any model, and if the filter can't run, nothing is sent.</li>
+                <li>Wrote the scoring that compares the models on accuracy, speed and cost, and worked
+                  on the prompts.</li>
+              </ul>
+              <p class="card-links">
+                <a href="https://pct-evaluator.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                <span class="link-note">free server, can take 30 s to wake up</span>
+                <!-- TODO: add the code link once public: https://github.com/egyabaah/llm-evaluator-for-pct -->
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Android GUI agent -->
+        <article class="card" id="agent" aria-labelledby="p-agent">
+          <div class="card-media media-agent">
+            <figure>
+              <picture>
+                <source srcset="assets/android-gui-agent-still.png" media="(prefers-reduced-motion: reduce)">
+                <img src="assets/android-gui-agent.gif" width="300" height="667" loading="lazy" decoding="async"
+                     alt="The agent opens Markor, names a new file, types a note and saves it.">
+              </picture>
+              <figcaption>Creating a note in Markor, 8 steps. Sped up 2.5×.</figcaption>
+            </figure>
+          </div>
+          <div class="card-body">
+            <p class="badge badge-team">Team project</p>
+            <h3 id="p-agent">Android GUI Agent</h3>
+            <p class="card-meta">TUM · Oct 2026</p>
+            <ul class="tags" aria-label="Stack">
+              <li>Python</li><li>Claude API</li><li>AndroidWorld</li><li>Ollama</li>
+            </ul>
+            <p class="summary">
+              An agent that uses Android apps on its own. At every step it looks at a screenshot and
+              the list of things on screen, picks one tap or keystroke, and does it. Google's
+              AndroidWorld benchmark then checks whether the task really got done.
+            </p>
+
+            <h4>Contributions</h4>
+            <ul class="points">
+              <li>Gave it a memory of earlier steps, a list of what's still left to do, and a final
+                check, so it stops saying "done" too early.</li>
+              <li>Got it through harder tasks it had never seen, like planning a route through several
+                towns in OsmAnd and copying expenses from one app to another.</li>
+              <li>Fixed the small things that break agents on a real screen: taps during animations,
+                lost accents when typing, buttons with no label. It also runs on local models.</li>
+            </ul>
+
+            <dl class="numbers">
+              <div><dt>24 / 24</dt><dd>runs passed in the final course study</dd></div>
+              <div><dt>17 / 19</dt><dd>passed on fresh random tasks afterwards</dd></div>
+              <div><dt>~$2.90</dt><dd>API cost for 50 runs</dd></div>
+            </dl>
+            <!-- TODO: add the code link once public: https://github.com/egyabaah/android-gui-agent -->
+          </div>
+        </article>
+
+        <!-- 3. Voicen -->
+        <article class="card card-flip" id="voicen" aria-labelledby="p-voicen">
+          <div class="card-media media-voicen">
+            <figure>
+              <div class="screens">
+                <img class="screen screen-left" src="assets/voicen-library.jpg" width="591" height="1152" loading="lazy" decoding="async"
+                     alt="Library screen listing documents with their reading progress.">
+                <img class="screen screen-front" src="assets/voicen-reader.jpg" width="591" height="1152" loading="lazy" decoding="async"
+                     alt="Reader screen: a PDF page with the sentence being read shaded and the current word highlighted, playback controls below.">
+                <img class="screen screen-right" src="assets/voicen-voices.jpg" width="591" height="1152" loading="lazy" decoding="async"
+                     alt="Voice picker listing languages and accents, with offline voices marked.">
+              </div>
+              <figcaption>The reader highlights each word as it's spoken. Library and voice picker behind.</figcaption>
+            </figure>
+          </div>
+          <div class="card-body">
+            <p class="badge badge-solo">Solo project</p>
+            <h3 id="p-voicen">Voicen</h3>
+            <p class="card-meta">Nov 2024 – Jun 2025</p>
+            <ul class="tags" aria-label="Stack">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Azure Speech</li><li>WatermelonDB</li>
+            </ul>
+            <p class="summary">
+              An app that reads PDFs, text files and web pages out loud and highlights each word as
+              it goes. It works offline, and it's on Google Play and the App Store.
+            </p>
+
+            <h4>What went into it</h4>
+            <ul class="points">
+              <li>Long PDFs load a few pages at a time, so a whole book doesn't run the phone out of
+                memory.</li>
+              <li>Two kinds of voices: natural cloud voices from Azure, and voices on the phone for
+                when you're offline. Reading keeps going with the screen locked.</li>
+              <li>Offline sync, scanning paper pages with the camera, subscriptions and crash
+                reports, plus a lot of native build fixing to keep it all compiling.</li>
+            </ul>
+
+            <p class="card-links">
+              <a href="https://play.google.com/store/apps/details?id=com.manny.voicen" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a>
+              <a href="https://apps.apple.com/app/voicen-ai-text-to-speech/id6743101399" target="_blank" rel="noopener noreferrer">App Store <span aria-hidden="true">↗</span></a>
+              <!-- TODO: add the code link once public: https://github.com/egyabaah/voicen -->
+            </p>
+          </div>
+        </article>
+
+        <!-- Smaller projects -->
+        <h3 class="work-subhead">More things I've built</h3>
+        <div class="mini-grid">
+          <article class="mini-card" id="keyz" aria-labelledby="p-keyz">
+            <p class="badge badge-founder">Co-founder</p>
+            <h4 id="p-keyz">KEYZ</h4>
+            <p class="card-meta">Tech lead · Oct 2025 – now</p>
+            <p class="mini-summary">
+              Software for hotel teams to plan the day, hand out tasks and talk to each other across
+              languages, on web and mobile.
+            </p>
+            <ul class="points">
+              <li>I lead the web app, the mobile app and the backend on Google Cloud.</li>
+              <li>Built the part that turns voice notes into tasks and schedules, in 10 languages.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>12.0% → 7.6%</dt><dd>word error rate on voice notes</dd></div>
+            </dl>
+          </article>
+
+          <article class="mini-card" id="ugpartner" aria-labelledby="p-ug">
+            <p class="badge badge-founder">Founder</p>
+            <h4 id="p-ug">UG Partner</h4>
+            <p class="card-meta">Developer · Mar 2022 – Oct 2024</p>
+            <p class="mini-summary">
+              A study app for University of Ghana students: past exam papers that work offline, a GPA
+              calculator and campus timetables.
+            </p>
+            <ul class="points">
+              <li>Grew it to 15,000+ monthly users and #7 in Education on the Ghana App Store.</li>
+              <li>Cut the Android crash rate from 23.4% to 0.54% by moving its storage to an
+                encrypted database.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>50,000+</dt><dd>downloads</dd></div>
+            </dl>
+          </article>
+
+          <article class="mini-card" id="retention" aria-labelledby="p-partner">
+            <p class="badge badge-study">Project study</p>
+            <h4 id="p-partner">Retention &amp; messaging for a partner firm</h4>
+            <p class="card-meta">TUM · Sep 2026 – now</p>
+            <p class="mini-summary">
+              Two new modules for a company's live operations platform, used at six sites. Built in a
+              team of four.
+            </p>
+            <ul class="points">
+              <li>A daily job that scores customer retention and deletes old data after 30 days, as GDPR
+                requires.</li>
+              <li>Internal messaging where each site only sees its own conversations.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>19 s → 0.03 s</dt><dd>dashboard load time</dd></div>
+            </dl>
+          </article>
+
+          <article class="mini-card" id="youtube" aria-labelledby="p-yt">
+            <p class="badge badge-team">Team project</p>
+            <h4 id="p-yt">What makes a YouTube video do well?</h4>
+            <p class="card-meta">TUM · Sep 2026</p>
+            <p class="mini-summary">
+              We tested whether a video's frames and text predict its performance better than plain
+              channel and upload data.
+            </p>
+            <ul class="points">
+              <li>Cleaned a dataset of 1,860 videos and 39,060 frames, and built a tracker that
+                followed 12,000+ new uploads.</li>
+              <li>Trained image and text models on it. A simple model on the metadata did just as well.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>0.62 vs 0.60</dt><dd>AUC: metadata vs video content</dd></div>
+            </dl>
+          </article>
+
+          <article class="mini-card" id="airline" aria-labelledby="p-airline">
+            <p class="badge badge-team">Team project</p>
+            <h4 id="p-airline">Which airline passengers leave unhappy?</h4>
+            <p class="card-meta">TUM · Dec 2025 – Jan 2026</p>
+            <p class="mini-summary">
+              Five models trained on about 130,000 passenger survey answers to predict who leaves
+              dissatisfied, and which services matter most. My first real machine learning project.
+            </p>
+            <ul class="points">
+              <li>Did the data exploration, including a multicollinearity check, and replaced our
+                manual preprocessing with a scikit-learn pipeline.</li>
+              <li>Built the random forest, the best of the five models, and fixed our neural network.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>0.994</dt><dd>ROC-AUC for the random forest</dd></div>
+            </dl>
+          </article>
+
+          <article class="mini-card" id="tinygpt" aria-labelledby="p-tinygpt">
+            <p class="badge badge-solo">Personal project</p>
+            <h4 id="p-tinygpt">TinyGPT, from a single neuron up</h4>
+            <p class="card-meta">Sep – Dec 2026</p>
+            <p class="mini-summary">
+              My code-along to Andrej Karpathy's videos: from one neuron worked out by hand to a
+              small GPT that writes in the style of Shakespeare.
+            </p>
+            <ul class="points">
+              <li>Wrote backpropagation by hand for a neuron and a small network, checked the
+                gradients, then rebuilt it all in PyTorch.</li>
+              <li>Built a 110,000-parameter GPT from attention up and trained it on Shakespeare's
+                plays.</li>
+            </ul>
+            <dl class="metrics-row">
+              <div><dt>4.30 → 1.89</dt><dd>validation loss over 3,000 training steps</dd></div>
+            </dl>
+            <!-- TODO: add the code link once public (local repo: nanoGPT) -->
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey -->
+    <section class="journey" id="journey" aria-labelledby="journey-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="journey-title" class="section-title">The road so far</h2>
+          <p class="section-lead">
+            I studied accounting in Accra and taught myself to code on the side. My first real users
+            came from an app I built for my classmates, and I haven't stopped building since.
+            <span class="journey-hint">Scroll down and follow it.</span>
+          </p>
+        </div>
+
+        <div class="road" data-road>
+          <svg class="road-svg" aria-hidden="true" focusable="false">
+            <defs>
+              <!-- fades the road in at the start and out after the last stop -->
+              <linearGradient id="road-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+                <stop class="fade-in" offset="0.05" stop-color="#fff"/>
+                <stop class="fade-out" offset="0.9" stop-color="#fff"/>
+                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+              <mask id="road-mask" maskUnits="userSpaceOnUse">
+                <rect class="mask-rect" x="0" y="0" width="1" height="1" fill="url(#road-fade)"/>
+              </mask>
+            </defs>
+            <g mask="url(#road-mask)">
+              <path class="road-edge"/><path class="road-base"/><path class="road-dash"/>
+              <path class="road-progress"/>
+            </g>
+          </svg>
+          <ol class="road-stops">
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-ghana-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">2019</span>
+                <span class="stop-name">University of Ghana</span>
+              </button>
+              <div class="stop-panel" id="stop-ghana" role="region" aria-labelledby="stop-ghana-btn">
+                <p class="stop-when">Sep 2019 – Aug 2023 · Accra</p>
+                <h3>B.Sc. Business Administration (Accounting)</h3>
+                <p>
+                  Graduated with a 3.69 / 4.00 GPA (1.3 in German grades). Along the way I taught
+                  myself to code. Python came first, through MIT's 6.00.1x introduction to
+                  programming, which I audited on edX. Then came Harvard's CS50x and Duke's Java
+                  course.
+                </p>
+              </div>
             </li>
-          </ul>
-
-          <h4>Result</h4>
-          <ul>
-            <li>Course study, Series 3: 24 of 24 verifier-scored episodes passed (Series 2: 23 of 24).
-              The one changed outcome can't be credited to a single change, and the study
-              showed no advantage for the agent variant that checks its own expectations.</li>
-            <li>Development runs on two randomly drawn fresh seeds: 17 of 19 scored episodes
-              passed across five tasks. These are small checks, not a frozen series.</li>
-            <li>Two OsmAnd episodes passed that the old error budget would have stopped.</li>
-          </ul>
-
-          <p class="project-links">
-            <!-- TODO: confirm the URL once the repository is public. -->
-            <a href="https://github.com/egyabaah/android-gui-agent">Repository</a>
-          </p>
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-ug-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">2022</span>
+                <span class="stop-name">UG Partner</span>
+              </button>
+              <div class="stop-panel" id="stop-ug" role="region" aria-labelledby="stop-ug-btn">
+                <p class="stop-when">Mar 2022 – Oct 2024 · Founder &amp; developer</p>
+                <h3>My first app with real users</h3>
+                <p>
+                  It started as a small Python grade predictor that ran in the command line. It grew
+                  into a study app for students at my own university, reached 50,000+ downloads,
+                  and taught me what happens when real people use your code on old phones.
+                  <a href="#ugpartner">More about it ↑</a>
+                </p>
+              </div>
+            </li>
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-voicen-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">2024</span>
+                <span class="stop-name">Voicen</span>
+              </button>
+              <div class="stop-panel" id="stop-voicen" role="region" aria-labelledby="stop-voicen-btn">
+                <p class="stop-when">Nov 2024 – Jun 2025 · Solo</p>
+                <h3>A reading app, from idea to both app stores</h3>
+                <p>
+                  I designed, built and shipped it alone: the reader, the voices, payments and
+                  releases. <a href="#voicen">More about it ↑</a>
+                </p>
+              </div>
+            </li>
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-tum-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">2025</span>
+                <span class="stop-name">TUM, Heilbronn</span>
+              </button>
+              <div class="stop-panel" id="stop-tum" role="region" aria-labelledby="stop-tum-btn">
+                <p class="stop-when">Apr 2025 – present · Heilbronn, Germany</p>
+                <h3>M.Sc. Management &amp; Digital Technology</h3>
+                <p>
+                  A master's that mixes management with technology. Current grade 1.3. In my first
+                  semester I went deeper into Python in a Python and advanced data science course:
+                  pandas, NumPy and the classical machine learning models, ending in
+                  <a href="#airline">a team project on airline passenger satisfaction</a>.
+                </p>
+                <p>I'm also in the TUM Venture Lab Student Tech Track.</p>
+              </div>
+            </li>
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-keyz-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">2025</span>
+                <span class="stop-name">KEYZ</span>
+              </button>
+              <div class="stop-panel" id="stop-keyz" role="region" aria-labelledby="stop-keyz-btn">
+                <p class="stop-when">Oct 2025 – now · Co-founder &amp; tech lead</p>
+                <h3>Software for hotel teams</h3>
+                <p>
+                  I lead the tech side of a small startup, from the mobile app to the cloud. In 2026
+                  I also joined the Campus Founders incubator. <a href="#keyz">More about it ↑</a>
+                </p>
+              </div>
+            </li>
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-projects-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">2026</span>
+                <span class="stop-name">Deep into AI</span>
+              </button>
+              <div class="stop-panel" id="stop-projects" role="region" aria-labelledby="stop-projects-btn">
+                <p class="stop-when">2026 · Courses and team projects at TUM</p>
+                <h3>Learning how the models work, then building with them</h3>
+                <p>
+                  This year my courses took me from CNNs, RNNs and LSTMs up to transformers, and
+                  then into how language models are built: pretraining, fine-tuning, reinforcement
+                  learning and distillation. To really understand it, I
+                  worked through Andrej Karpathy's neural network videos and wrote the code along
+                  with him, up to <a href="#tinygpt">a small GPT of my own</a>, the way I first
+                  learned to program. Alongside that, I worked on four
+                  team projects:
+                </p>
+                <ul class="stop-list">
+                  <li><a href="#pct">PCT evaluator</a>, with Thermo Fisher Scientific (July)</li>
+                  <li><a href="#youtube">YouTube performance study</a> (September)</li>
+                  <li><a href="#retention">Modules for a partner firm's platform</a> (since September)</li>
+                  <li><a href="#agent">Android GUI agent</a> (October)</li>
+                </ul>
+                <p>I was also accepted into TUMSelect.</p>
+              </div>
+            </li>
+            <li class="stop">
+              <button class="stop-btn" type="button" id="stop-now-btn">
+                <span class="stop-dot" aria-hidden="true"></span>
+                <span class="stop-year">Now</span>
+                <span class="stop-name">Next stop?</span>
+              </button>
+              <div class="stop-panel" id="stop-now" role="region" aria-labelledby="stop-now-btn">
+                <p class="stop-when">Where I'm headed</p>
+                <h3>Building things that help people</h3>
+                <p>
+                  The work I'm proudest of made something easier for someone: past papers for
+                  students, a voice for people who'd rather listen than read, a way for hotel teams to understand
+                  each other across languages, a second opinion before stopping antibiotics. I want
+                  to keep doing that, with AI where it really helps and plain good software where it
+                  doesn't.
+                </p>
+              </div>
+            </li>
+          </ol>
         </div>
-        <figure class="project-media project-media--tall">
-          <picture>
-            <source srcset="assets/android-gui-agent-still.png" media="(prefers-reduced-motion: reduce)">
-            <img src="assets/android-gui-agent.gif" width="300" height="667" loading="lazy" decoding="async"
-                 alt="The agent opens Markor on an Android emulator, names a new file, types the note text and saves it.">
-          </picture>
-          <figcaption>MarkorCreateNote, seed 203: passed in 8 steps (46 s), shown at 2.5× speed.</figcaption>
-        </figure>
-      </article>
 
-      <!-- 2. Voicen -->
-      <article class="project" aria-labelledby="p-voicen">
-        <div class="project-text">
-          <h3 id="p-voicen">
-            <img class="app-icon" src="assets/voicen-icon.png" width="40" height="40" alt="">
-            Voicen
-          </h3>
-          <p class="meta">Solo project · July 2024 to 2026 · Expo, React Native, TypeScript</p>
+        <p class="road-end">
+          <strong>None of these roads was straight, and none took the same time.</strong>
+          Each one, long or short, winding or not, taught me something. The destination, for me,
+          is being a little better today than I was yesterday, and putting that into whatever
+          I'm building.
+        </p>
+      </div>
+    </section>
 
-          <h4>The problem</h4>
-          <p>
-            Listening to PDFs and other documents on a phone, with the current word highlighted as
-            it is read, and the library still working offline.
-          </p>
-
-          <h4>What I did</h4>
-          <p class="credit">I designed and built the app on my own:</p>
-          <ul>
-            <li>A playback engine that switches between on-device speech and cloud audio, with
-              background playback, lock-screen controls and the next five sentences prefetched.</li>
-            <li>PDF.js running inside a WebView, behind a promise-based message bridge, with
-              documents loaded in chunks and old pages evicted from memory.</li>
-            <li>Offline-first storage (WatermelonDB, MMKV, Redux Toolkit) with Supabase sync.</li>
-            <li>Native work: custom Expo config plugins, patches such as Android 16's 64 KB
-              memory-page alignment for ML Kit, and forks of the TTS and FFmpeg libraries it uses.</li>
-            <li>On-device text recognition with ML Kit, for scanned pages.</li>
-          </ul>
-
-          <h4>Result</h4>
-          <p>
-            Published on Google Play and the App Store (version 0.6.0), with about 690 commits
-            since July 2024.
-          </p>
-
-          <p class="project-links">
-            <a href="https://play.google.com/store/apps/details?id=com.manny.voicen">Google Play</a>
-            <!-- TODO: add the App Store link. -->
-            <!-- TODO: confirm the URL once the repository is public. -->
-            <a href="https://github.com/egyabaah/voicen">Repository</a>
-          </p>
+    <!-- Skills -->
+    <section class="skills" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="skills-title" class="section-title">What I work with</h2>
+          <p class="section-lead">The languages and tools I use day to day.</p>
         </div>
-      </article>
+        <dl class="skills-list">
+          <div class="skill-row">
+            <dt>Languages</dt>
+            <dd><ul>
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Kotlin</li><li>Java</li><li>HTML / CSS</li><li>R</li>
+            </ul></dd>
+          </div>
+          <div class="skill-row">
+            <dt>AI &amp; machine learning</dt>
+            <dd><ul>
+              <li>LLM evaluation</li><li>Agents</li><li>Claude, OpenAI and Gemini APIs</li><li>PyTorch</li>
+              <li>Hugging Face</li><li>scikit-learn</li><li>pandas</li><li>NumPy</li><li>Ollama</li>
+            </ul></dd>
+          </div>
+          <div class="skill-row">
+            <dt>Mobile &amp; frontend</dt>
+            <dd><ul>
+              <li>React Native</li><li>Expo</li><li>React</li><li>Next.js</li><li>WatermelonDB</li><li>Playwright</li>
+            </ul></dd>
+          </div>
+          <div class="skill-row">
+            <dt>Backend &amp; cloud</dt>
+            <dd><ul>
+              <li>Django</li><li>Flask</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
+              <li>Google Cloud</li><li>Supabase</li><li>Firebase</li><li>AWS</li><li>Azure</li><li>GitHub Actions</li>
+            </ul></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
 
-      <!-- 3. LLM evaluator -->
-      <article class="project" aria-labelledby="p-eval">
-        <div class="project-text">
-          <h3 id="p-eval">LLM evaluator for antibiotic stewardship</h3>
-          <p class="meta">Team project · TUM Generative AI course, 2026 · Python Flask, React, TypeScript</p>
-
-          <h4>The problem</h4>
-          <p>
-            Can language models make one narrow clinical call: whether to stop antibiotics, based
-            on procalcitonin (PCT) levels? And how do you compare models fairly without sending patient
-            identifiers to a model provider?
-          </p>
-
-          <h4>What I did</h4>
-          <p class="credit">
-            I built most of the platform and worked on the prompt team. Teammates, including
-            Hamza Ben Yaacoub, wrote the synthetic benchmark cases and prompts and built the
-            clinician dashboard and PCT history views.
-          </p>
-          <ul>
-            <li>A Flask backend and a React + Vite frontend, with SQLite storage.</li>
-            <li>Adapters for OpenAI, Anthropic and Gemini that share one structured-output schema.</li>
-            <li>A local privacy gateway (Microsoft Presidio) that replaces identifiers before any
-              prompt is built, and refuses to send anything when its model is missing.</li>
-            <li>Scoring: deterministic checks (action label, PCT arithmetic, valid JSON) plus an
-              optional LLM judge, with human review overrides stored separately.</li>
-            <li>Prompt variants, written with the prompt team.</li>
-          </ul>
-
-          <h4>Result</h4>
-          <p>
-            A working research prototype that compares models case by case on synthetic data.
-            It is not clinically validated and must not be used with real patient data.
-          </p>
-
-          <p class="project-links">
-            <!-- TODO: confirm the URL once the repository is public. -->
-            <a href="https://github.com/egyabaah/llm-evaluator-for-pct">Repository</a>
-          </p>
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-box">
+        <h2 id="contact-title">Say hi</h2>
+        <!-- The address is put together by the script below, so simple bots can't read it from the HTML. -->
+        <p class="contact-email"><span data-email="emmanuel.gyabaah|tum.de">emmanuel.gyabaah [at] tum.de</span></p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" data-email-button hidden>Email me</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/egyabaah" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="https://github.com/egyabaah" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
         </div>
-        <figure class="project-media">
-          <img src="assets/llm-evaluator.jpg" width="1440" height="900" loading="lazy" decoding="async"
-               alt="Evaluation run page: three models (Gemini, GPT-4o, Claude) side by side on one synthetic case, each with rubric scores for action label, PCT interpretation, clinical reasoning and safety.">
-          <figcaption>Comparing three models on one synthetic case with the scoring rubric.</figcaption>
-        </figure>
-      </article>
+      </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <p>
-      <a href="https://github.com/egyabaah">GitHub</a> ·
-      <a href="https://www.linkedin.com/in/egyabaah">LinkedIn</a>
-    </p>
-    <p class="small">Plain HTML and CSS. No cookies, no tracking.</p>
+  <footer class="footer">
+    <div class="wrap">
+      <p>© 2026 Emmanuel Gyabaah</p>
+    </div>
   </footer>
+
+  <script>
+    // Light/dark switch.
+    (function () {
+      var root = document.documentElement;
+      var button = document.querySelector(".theme-toggle");
+      var systemLight = window.matchMedia("(prefers-color-scheme: light)");
+
+      function current() {
+        return root.dataset.theme || (systemLight.matches ? "light" : "dark");
+      }
+
+      function label() {
+        button.setAttribute("aria-label", current() === "dark" ? "Switch to light mode" : "Switch to dark mode");
+      }
+
+      button.addEventListener("click", function () {
+        var next = current() === "dark" ? "light" : "dark";
+        root.dataset.theme = next;
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        label();
+      });
+
+      systemLight.addEventListener("change", label);
+      label();
+    })();
+
+    // Phone menu.
+    (function () {
+      var header = document.querySelector(".nav");
+      var toggle = document.querySelector(".menu-toggle");
+      var nav = document.getElementById("site-nav");
+      var desktop = window.matchMedia("(min-width: 44rem)");
+      if (!header || !toggle || !nav) return;
+
+      function setOpen(open) {
+        header.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      }
+
+      toggle.addEventListener("click", function () {
+        setOpen(!header.classList.contains("is-open"));
+      });
+
+      nav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () { setOpen(false); });
+      });
+
+      document.addEventListener("click", function (e) {
+        if (header.classList.contains("is-open") && !header.contains(e.target)) setOpen(false);
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && header.classList.contains("is-open")) {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+
+      desktop.addEventListener("change", function (e) {
+        if (e.matches) setOpen(false);
+      });
+    })();
+
+    // The road: a winding path through the stops. As you scroll, an orange line draws along it,
+    // each stop lights up when the line reaches it, and its story fades in.
+    (function () {
+      var road = document.querySelector("[data-road]");
+      if (!road) return;
+      var buttons = Array.prototype.slice.call(road.querySelectorAll(".stop-btn"));
+      var stops = buttons.map(function (b) { return b.parentElement; });
+      var dots = Array.prototype.slice.call(road.querySelectorAll(".stop-dot"));
+      var svg = road.querySelector(".road-svg");
+      var progress = svg.querySelector(".road-progress");
+      var ending = document.querySelector(".road-end");
+      var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var samples = [], stopY = [], total = 0, tailY = 0;
+
+      // One smooth curve through all the stops (a Catmull-Rom spline), with a lead-in at the
+      // start and a tail after the last stop that fades out: the road doesn't end.
+      function segments(pts) {
+        var list = [];
+        for (var i = 0; i < pts.length - 1; i++) {
+          var p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+          list.push(" C" + (p1.x + (p2.x - p0.x) / 6) + " " + (p1.y + (p2.y - p0.y) / 6) +
+                    " " + (p2.x - (p3.x - p1.x) / 6) + " " + (p2.y - (p3.y - p1.y) / 6) +
+                    " " + p2.x + " " + p2.y);
+        }
+        return list;
+      }
+
+      // The tail turns away from the last stop's text: on wide screens text alternates sides
+      // (odd stops on the left), on phones it is always on the right.
+      var wide = window.matchMedia("(min-width: 60rem)");
+      function tailTurn() {
+        if (!wide.matches) return -8;
+        return dots.length % 2 === 1 ? 110 : -110;
+      }
+
+      function draw() {
+        var box = road.getBoundingClientRect();
+        var pts = dots.map(function (dot) {
+          var r = dot.getBoundingClientRect();
+          return { x: r.left + r.width / 2 - box.left, y: r.top + r.height / 2 - box.top };
+        });
+        var first = pts[0], last = pts[pts.length - 1];
+        var lead = first.y + 40;
+        var tail = 120;
+        var all = [{ x: first.x + (first.x - pts[1].x) * 0.35, y: first.y - lead }]
+          .concat(pts)
+          .concat([{ x: last.x + tailTurn(), y: last.y + tail }]);
+        var segs = segments(all);
+        var start = "M" + all[0].x + " " + all[0].y;
+        var top = all[0].y, height = all[all.length - 1].y - top;
+
+        svg.setAttribute("width", box.width);
+        svg.setAttribute("height", Math.max(box.height, all[all.length - 1].y + 10));
+        svg.style.top = "0px";
+        svg.querySelectorAll("g path").forEach(function (path) { path.setAttribute("d", start + segs.join("")); });
+
+        // fade: in over the lead-in, out over the tail
+        var grad = svg.querySelector("#road-fade");
+        grad.setAttribute("y1", top);
+        grad.setAttribute("y2", top + height);
+        grad.querySelector(".fade-in").setAttribute("offset", (lead * 0.8) / height);
+        grad.querySelector(".fade-out").setAttribute("offset", (last.y - top + 10) / height);
+        var rect = svg.querySelector(".mask-rect");
+        rect.setAttribute("x", -50);
+        rect.setAttribute("y", top - 20);
+        rect.setAttribute("width", box.width + 100);
+        rect.setAttribute("height", height + 40);
+
+        // Remember where along the road each height is, so scrolling can fill it quickly.
+        total = progress.getTotalLength();
+        samples = [];
+        for (var len = 0; len <= total; len += 6) {
+          samples.push({ len: len, y: progress.getPointAtLength(len).y });
+        }
+        samples.push({ len: total, y: progress.getPointAtLength(total).y });
+        stopY = pts.map(function (p) { return p.y; });
+        tailY = last.y + 40;
+        update();
+      }
+
+      // The "reading line" sits a little below the middle of the screen.
+      function update() {
+        var line = still ? Infinity : window.innerHeight * 0.62 - road.getBoundingClientRect().top;
+        var done = 0;
+        for (var i = 0; i < samples.length && samples[i].y <= line; i++) done = samples[i].len;
+        if (line === Infinity) done = total;
+        progress.style.strokeDasharray = done + " " + (total + 40);
+
+        var current = -1;
+        stopY.forEach(function (y, j) {
+          var reached = y <= line;
+          stops[j].classList.toggle("is-passed", reached);
+          if (reached) {
+            current = j;
+            stops[j].classList.add("is-seen"); // a story stays once it has appeared
+          }
+        });
+        stops.forEach(function (stop, j) { stop.classList.toggle("is-current", j === current); });
+        if (ending && tailY <= line) ending.classList.add("is-seen");
+      }
+
+      var ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(function () { ticking = false; update(); });
+      }
+
+      // Clicking a stop brings it to the reading line; arrow keys move along the road.
+      function goTo(i) {
+        var dot = dots[i].getBoundingClientRect();
+        window.scrollTo({
+          top: window.scrollY + dot.top + dot.height / 2 - window.innerHeight * 0.55,
+          behavior: still ? "auto" : "smooth"
+        });
+      }
+      buttons.forEach(function (b, i) {
+        b.addEventListener("click", function () { goTo(i); });
+        b.addEventListener("keydown", function (e) {
+          var step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+          if (e.key === "Home") step = -i;
+          if (e.key === "End") step = buttons.length - 1 - i;
+          if (step === undefined) return;
+          e.preventDefault();
+          var next = Math.min(buttons.length - 1, Math.max(0, i + step));
+          buttons[next].focus({ preventScroll: true });
+          goTo(next);
+        });
+      });
+
+      road.classList.add("is-ready");
+      if (still) road.classList.add("is-still");
+      if (stops[0]) stops[0].classList.add("is-seen");
+      draw();
+      window.addEventListener("scroll", onScroll, { passive: true });
+      if (window.ResizeObserver) new ResizeObserver(draw).observe(road);
+      else window.addEventListener("resize", draw);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
+    })();
+
+    // Put the email address together.
+    (function () {
+      var holder = document.querySelector("[data-email]");
+      if (!holder) return;
+      var parts = holder.getAttribute("data-email").split("|");
+      var address = parts[0] + "@" + parts[1];
+      var link = document.createElement("a");
+      link.href = "mailto:" + address;
+      link.textContent = address;
+      holder.replaceWith(link);
+      var button = document.querySelector("[data-email-button]");
+      if (button) {
+        button.href = "mailto:" + address;
+        button.hidden = false;
+      }
+    })();
+
+    // Don't autoplay the demo video for people who turn off motion; give them controls instead.
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      document.querySelectorAll(".demo-video").forEach(function (v) {
+        v.removeAttribute("autoplay");
+        v.pause();
+        v.controls = true;
+      });
+    }
+  </script>
 </body>
 </html>
