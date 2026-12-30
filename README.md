@@ -14,15 +14,12 @@ python3 -m http.server 8791 --bind 127.0.0.1
 
 Then open http://127.0.0.1:8791/.
 
-## Before publishing
+## Still to do
 
-- [ ] Read the intro, the project texts and the "road so far" stops, and change anything
-      that doesn't sound like you.
-- [ ] Add the "Code" links once these repositories are public (TODO comments in
-      `index.html`): `android-gui-agent`, `voicen`, `llm-evaluator-for-pct`, and the
-      TinyGPT code-along (local `nanoGPT` repo, not on GitHub yet).
-- [ ] Confirm the PCT project may name Thermo Fisher Scientific publicly.
-- [ ] Retake the Voicen screenshots with a public-domain book.
+- [ ] Add the Android GUI agent's code link once that repository is public (a TODO comment in
+      `index.html`).
+- [ ] Retake the Voicen reader and library screenshots with a public-domain book, then show all
+      three phones again.
 - [ ] Optional: add a CV at `cv.pdf` and link it in the header and footer.
 
 ## Image sources
@@ -32,8 +29,8 @@ Then open http://127.0.0.1:8791/.
   poster.
 - `assets/pct-walkthrough.mp4`: `docs/screenshots/platform-walkthrough.gif` from the evaluator,
   converted to H.264 (blank first 0.2 s cut); `pct-walkthrough-poster.jpg` is its frame at 15.2 s.
-- `assets/voicen-reader.jpg`, `voicen-library.jpg`, `voicen-voices.jpg`: Android screenshots of
-  Voicen, with the status bar and system navigation bar cropped off.
+- `assets/voicen-voices.jpg`: an Android screenshot of Voicen's voice picker, with the status bar
+  and system navigation bar cropped off.
 - `assets/emmanuel.jpg` (portrait, wide screens), `emmanuel-face.jpg` (headshot, phones and the
   home-screen icon) and `og-image.jpg` (1200 × 630 link preview): crops of my own photo, with the
   photo metadata removed.

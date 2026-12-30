@@ -29,7 +29,7 @@
   --dim: #6b6b6b;
   --accent: #c2410c;
   --badge-team: #e8effd;    --badge-team-fg: #1d4ed8;
-  --badge-solo: #e6f4ea;    --badge-solo-fg: #15803d;
+  --badge-solo: #e6f4ea;    --badge-solo-fg: #166534;
   --badge-founder: #fdf1d6; --badge-founder-fg: #92400e;
   --badge-study: #f2e9fd;   --badge-study-fg: #7e22ce;
   color-scheme: light;
@@ -46,7 +46,7 @@
     --dim: #6b6b6b;
     --accent: #c2410c;
     --badge-team: #e8effd;    --badge-team-fg: #1d4ed8;
-    --badge-solo: #e6f4ea;    --badge-solo-fg: #15803d;
+    --badge-solo: #e6f4ea;    --badge-solo-fg: #166534;
     --badge-founder: #fdf1d6; --badge-founder-fg: #92400e;
     --badge-study: #f2e9fd;   --badge-study-fg: #7e22ce;
     color-scheme: light;
@@ -395,6 +395,7 @@ section[id] { scroll-margin-top: 5rem; }
   box-shadow: 0 25px 50px -25px rgba(0, 0, 0, 0.7);
 }
 .screen-front { position: relative; z-index: 2; }
+.screen:only-child { width: 62%; }
 .screen-left { transform: translateX(-56%) rotate(-7deg) scale(0.84); }
 .screen-right { transform: translateX(56%) rotate(7deg) scale(0.84); }
 
@@ -492,7 +493,6 @@ section[id] { scroll-margin-top: 5rem; }
   .card-wide { grid-template-columns: 1fr; }
   .card-wide .card-media { padding: 3rem 3rem 2rem; }
   .card-wide .card-media > * { position: static; }
-  .card-wide .card-media video { width: min(100%, 60rem); margin-inline: auto; }
   .card-wide .card-body { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 0 3rem; }
   .card-wide .card-side h4:first-child { margin-top: 0.4rem; }
 }
@@ -658,7 +658,7 @@ section[id] { scroll-margin-top: 5rem; }
 }
 /* Stops still ahead are dimmed until the line reaches them. */
 .js .road.is-ready .stop:not(.is-passed) .stop-name,
-.js .road.is-ready .stop:not(.is-passed) .stop-year { opacity: 0.7; }
+.js .road.is-ready .stop:not(.is-passed) .stop-year { opacity: 0.85; }
 .stop-btn:focus-visible { outline: none; }
 .stop-btn:focus-visible .stop-dot { outline: 2px solid var(--accent); outline-offset: 4px; }
 
