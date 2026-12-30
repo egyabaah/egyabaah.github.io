@@ -27,10 +27,13 @@ Then open http://127.0.0.1:8791/.
 
 ## Image sources
 
-- `assets/android-gui-agent.gif`: `docs/assets/demo-markor.gif` from android-gui-agent; the
-  `-still.png` is its first frame, shown when the visitor prefers reduced motion.
+- `assets/android-gui-agent.mp4`: `docs/assets/demo-markor.gif` from android-gui-agent, converted
+  to H.264 (756 KB GIF to 131 KB); `android-gui-agent-still.png` is its first frame, used as the
+  poster.
 - `assets/pct-walkthrough.mp4`: `docs/screenshots/platform-walkthrough.gif` from the evaluator,
   converted to H.264 (blank first 0.2 s cut); `pct-walkthrough-poster.jpg` is its frame at 15.2 s.
-- `assets/voicen-icon.png`: the Voicen app icon, scaled to 192 px.
 - `assets/voicen-reader.jpg`, `voicen-library.jpg`, `voicen-voices.jpg`: Android screenshots of
   Voicen, with the status bar and system navigation bar cropped off.
+- `assets/emmanuel.jpg` (portrait, wide screens), `emmanuel-face.jpg` (headshot, phones and the
+  home-screen icon) and `og-image.jpg` (1200 × 630 link preview): crops of my own photo, with the
+  photo metadata removed.

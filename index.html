@@ -3,19 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Emmanuel Gyabaah</title>
+  <title>Emmanuel Gyabaah · Software engineer, mobile apps and AI</title>
   <meta name="description" content="Emmanuel Gyabaah, software engineer and M.Sc. student at TUM. I've shipped mobile apps with 50,000+ downloads and now build AI agents and LLM evaluation tools.">
   <meta name="color-scheme" content="dark light">
-  <meta name="theme-color" content="#0e0d0c">
+  <meta name="theme-color" content="#0e0d0c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <link rel="canonical" href="https://egyabaah.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Emmanuel Gyabaah">
   <meta property="og:description" content="Software engineer and M.Sc. student at TUM. Mobile apps with 50,000+ downloads, AI agents and LLM evaluation tools.">
   <meta property="og:url" content="https://egyabaah.github.io/">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://egyabaah.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portrait of Emmanuel Gyabaah">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Emmanuel Gyabaah">
   <meta name="twitter:description" content="Software engineer and M.Sc. student at TUM. Mobile apps with 50,000+ downloads, AI agents and LLM evaluation tools.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2f2f0'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%230c0d10'%3EEG%3C/text%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="assets/emmanuel-face.jpg">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {"@context": "https://schema.org", "@type": "Person", "name": "Emmanuel Gyabaah",
+     "url": "https://egyabaah.github.io/", "image": "https://egyabaah.github.io/assets/og-image.jpg",
+     "jobTitle": "Software engineer", "alumniOf": "University of Ghana",
+     "affiliation": "Technical University of Munich",
+     "sameAs": ["https://github.com/egyabaah", "https://www.linkedin.com/in/egyabaah"]}
+  </script>
   <script>
     // Mark that JavaScript runs, and apply a saved theme before the page paints so it doesn't flash.
     document.documentElement.classList.add("js");
@@ -155,11 +169,9 @@
         <article class="card" id="agent" aria-labelledby="p-agent">
           <div class="card-media media-agent">
             <figure>
-              <picture>
-                <source srcset="assets/android-gui-agent-still.png" media="(prefers-reduced-motion: reduce)">
-                <img src="assets/android-gui-agent.gif" width="300" height="667" loading="lazy" decoding="async"
-                     alt="The agent opens Markor, names a new file, types a note and saves it.">
-              </picture>
+              <video class="demo-video" src="assets/android-gui-agent.mp4" poster="assets/android-gui-agent-still.png"
+                     width="300" height="668" autoplay muted loop playsinline preload="none"
+                     aria-label="The agent opens Markor, names a new file, types a note and saves it."></video>
               <figcaption>Creating a note in Markor, 8 steps. Sped up 2.5×.</figcaption>
             </figure>
           </div>
@@ -246,7 +258,7 @@
           <article class="mini-card" id="keyz" aria-labelledby="p-keyz">
             <p class="badge badge-founder">Co-founder</p>
             <h4 id="p-keyz">KEYZ</h4>
-            <p class="card-meta">Tech lead · Oct 2025 – now</p>
+            <p class="card-meta">Tech lead · Oct 2025 – present</p>
             <p class="mini-summary">
               Software for hotel teams to plan the day, hand out tasks and talk to each other across
               languages, on web and mobile.
@@ -263,7 +275,7 @@
           <article class="mini-card" id="ugpartner" aria-labelledby="p-ug">
             <p class="badge badge-founder">Founder</p>
             <h4 id="p-ug">UG Partner</h4>
-            <p class="card-meta">Developer · Mar 2022 – Oct 2024</p>
+            <p class="card-meta">Founder &amp; developer · Mar 2022 – Oct 2024</p>
             <p class="mini-summary">
               A study app for University of Ghana students: past exam papers that work offline, a GPA
               calculator and campus timetables.
@@ -281,7 +293,7 @@
           <article class="mini-card" id="retention" aria-labelledby="p-partner">
             <p class="badge badge-study">Project study</p>
             <h4 id="p-partner">Retention &amp; messaging for a partner firm</h4>
-            <p class="card-meta">TUM · Sep 2026 – now</p>
+            <p class="card-meta">TUM · Sep 2026 – present</p>
             <p class="mini-summary">
               Two new modules for a company's live operations platform, used at six sites. Built in a
               team of four.
@@ -333,7 +345,7 @@
           </article>
 
           <article class="mini-card" id="tinygpt" aria-labelledby="p-tinygpt">
-            <p class="badge badge-solo">Personal project</p>
+            <p class="badge badge-solo">Solo project</p>
             <h4 id="p-tinygpt">TinyGPT, from a single neuron up</h4>
             <p class="card-meta">Sep – Dec 2026</p>
             <p class="mini-summary">
@@ -417,7 +429,7 @@
                   It started as a small Python grade predictor that ran in the command line. It grew
                   into a study app for students at my own university, reached 50,000+ downloads,
                   and taught me what happens when real people use your code on old phones.
-                  <a href="#ugpartner">More about it ↑</a>
+                  <a href="#ugpartner">More about it <span aria-hidden="true">↑</span></a>
                 </p>
               </div>
             </li>
@@ -432,7 +444,7 @@
                 <h3>A reading app, from idea to both app stores</h3>
                 <p>
                   I designed, built and shipped it alone: the reader, the voices, payments and
-                  releases. <a href="#voicen">More about it ↑</a>
+                  releases. <a href="#voicen">More about it <span aria-hidden="true">↑</span></a>
                 </p>
               </div>
             </li>
@@ -461,11 +473,11 @@
                 <span class="stop-name">KEYZ</span>
               </button>
               <div class="stop-panel" id="stop-keyz" role="region" aria-labelledby="stop-keyz-btn">
-                <p class="stop-when">Oct 2025 – now · Co-founder &amp; tech lead</p>
+                <p class="stop-when">Oct 2025 – present · Co-founder &amp; tech lead</p>
                 <h3>Software for hotel teams</h3>
                 <p>
                   I lead the tech side of a small startup, from the mobile app to the cloud. In 2026
-                  I also joined the Campus Founders incubator. <a href="#keyz">More about it ↑</a>
+                  I also joined the Campus Founders incubator. <a href="#keyz">More about it <span aria-hidden="true">↑</span></a>
                 </p>
               </div>
             </li>
@@ -806,14 +818,33 @@
       }
     })();
 
-    // Don't autoplay the demo video for people who turn off motion; give them controls instead.
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    // Demo videos: a pause button for everyone; no autoplay (and native controls) for people who turn off motion.
+    (function () {
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       document.querySelectorAll(".demo-video").forEach(function (v) {
-        v.removeAttribute("autoplay");
-        v.pause();
-        v.controls = true;
+        if (reduce) {
+          v.removeAttribute("autoplay");
+          v.pause();
+          v.controls = true;
+          return;
+        }
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "media-toggle";
+        btn.setAttribute("aria-label", "Pause demo");
+        btn.textContent = "Pause";
+        btn.addEventListener("click", function () {
+          if (v.paused) { v.play(); } else { v.pause(); }
+        });
+        v.addEventListener("play", function () { btn.textContent = "Pause"; btn.setAttribute("aria-label", "Pause demo"); });
+        v.addEventListener("pause", function () { btn.textContent = "Play"; btn.setAttribute("aria-label", "Play demo"); });
+        var wrap = document.createElement("div");
+        wrap.className = "media-frame";
+        v.parentNode.insertBefore(wrap, v);
+        wrap.appendChild(v);
+        wrap.appendChild(btn);
       });
-    }
+    })();
   </script>
 </body>
 </html>
