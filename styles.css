@@ -395,6 +395,7 @@ section[id] { scroll-margin-top: 5rem; }
   box-shadow: 0 25px 50px -25px rgba(0, 0, 0, 0.7);
 }
 .screen-front { position: relative; z-index: 2; }
+.screen:only-child { width: 62%; }
 .screen-left { transform: translateX(-56%) rotate(-7deg) scale(0.84); }
 .screen-right { transform: translateX(56%) rotate(7deg) scale(0.84); }
 
