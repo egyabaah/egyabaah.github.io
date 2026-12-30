@@ -21,7 +21,7 @@ Then open http://127.0.0.1:8791/.
 - [ ] Add the "Code" links once these repositories are public (TODO comments in
       `index.html`): `android-gui-agent`, `voicen`, `llm-evaluator-for-pct`, and the
       TinyGPT code-along (local `nanoGPT` repo, not on GitHub yet).
-- [ ] Confirm the PCT project may name Thermo Fisher Scientific publicly.
+- [ ] Optional: tell the course contact at Thermo Fisher Scientific that the project is on the site (no NDA; no logo used).
 - [ ] Retake the Voicen screenshots with a public-domain book.
 - [ ] Optional: add a CV at `cv.pdf` and link it in the header and footer.
 
