@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Emmanuel Gyabaah · Software engineer, mobile apps and AI</title>
-  <meta name="description" content="Emmanuel Gyabaah, software engineer and M.Sc. student at TUM. I've shipped mobile apps with 50,000+ downloads and now build AI agents and LLM evaluation tools.">
+  <meta name="description" content="Emmanuel Gyabaah, software engineer and M.Sc. student at TUM. I've shipped two mobile apps, one with 50,000+ downloads, and now build AI agents and LLM evaluation tools.">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#0e0d0c" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <link rel="canonical" href="https://egyabaah.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Emmanuel Gyabaah">
-  <meta property="og:description" content="Software engineer and M.Sc. student at TUM. Mobile apps with 50,000+ downloads, AI agents and LLM evaluation tools.">
+  <meta property="og:description" content="Software engineer and M.Sc. student at TUM. Two shipped mobile apps, one with 50,000+ downloads. AI agents and LLM evaluation tools.">
   <meta property="og:url" content="https://egyabaah.github.io/">
   <meta property="og:image" content="https://egyabaah.github.io/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="Portrait of Emmanuel Gyabaah">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Emmanuel Gyabaah">
-  <meta name="twitter:description" content="Software engineer and M.Sc. student at TUM. Mobile apps with 50,000+ downloads, AI agents and LLM evaluation tools.">
+  <meta name="twitter:description" content="Software engineer and M.Sc. student at TUM. Two shipped mobile apps, one with 50,000+ downloads. AI agents and LLM evaluation tools.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2f2f0'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='system-ui,sans-serif' font-size='26' font-weight='800' fill='%230c0d10'%3EEG%3C/text%3E%3C/svg%3E">
   <link rel="apple-touch-icon" href="assets/emmanuel-face.jpg">
   <link rel="stylesheet" href="styles.css">
@@ -201,7 +201,7 @@
             <dl class="numbers">
               <div><dt>24 / 24</dt><dd>runs passed in the final course study</dd></div>
               <div><dt>17 / 19</dt><dd>passed on fresh random tasks afterwards</dd></div>
-              <div><dt>~$2.90</dt><dd>API cost for 50 runs</dd></div>
+              <div><dt>~$2.90</dt><dd>API cost for 50 development runs</dd></div>
             </dl>
             <!-- TODO: add the code link once public: https://github.com/egyabaah/android-gui-agent -->
           </div>
@@ -231,7 +231,7 @@
             </ul>
             <p class="summary">
               An app that reads PDFs, text files and web pages out loud and highlights each word as
-              it goes. It works offline, and it's on Google Play and the App Store.
+              it goes. It works offline, and it's on Google Play, with 500+ downloads, and the App Store.
             </p>
 
             <h4>What went into it</h4>
@@ -302,12 +302,15 @@
               team of four.
             </p>
             <ul class="points">
-              <li>A daily job that scores customer retention and deletes old data after 30 days, as GDPR
-                requires.</li>
+              <li>A member traffic light that flags members who stop coming, based on their weekly
+                visits. Its data is deleted 30 days after a membership ends, under the firm's GDPR
+                retention policy.</li>
+              <li>Moved its calculation out of the page and into a nightly worker that saves each day's
+                result and only replays the past week.</li>
               <li>Internal messaging where each site only sees its own conversations.</li>
             </ul>
             <dl class="metrics-row">
-              <div><dt>19 s → 0.03 s</dt><dd>dashboard load time</dd></div>
+              <div><dt>19 s → 0.03 s</dt><dd>traffic-light page load, on test data</dd></div>
             </dl>
           </article>
 
@@ -411,7 +414,7 @@
                 <span class="stop-year">2019</span>
                 <span class="stop-name">University of Ghana</span>
               </button>
-              <div class="stop-panel" id="stop-ghana" role="region" aria-labelledby="stop-ghana-btn">
+              <div class="stop-panel" id="stop-ghana">
                 <p class="stop-when">Sep 2019 – Aug 2023 · Accra</p>
                 <h3>B.Sc. Business Administration (Accounting)</h3>
                 <p>
@@ -428,7 +431,7 @@
                 <span class="stop-year">2022</span>
                 <span class="stop-name">UG Partner</span>
               </button>
-              <div class="stop-panel" id="stop-ug" role="region" aria-labelledby="stop-ug-btn">
+              <div class="stop-panel" id="stop-ug">
                 <p class="stop-when">Mar 2022 – Oct 2024 · Founder &amp; developer</p>
                 <h3>My first app with real users</h3>
                 <p>
@@ -445,7 +448,7 @@
                 <span class="stop-year">2024</span>
                 <span class="stop-name">Voicen</span>
               </button>
-              <div class="stop-panel" id="stop-voicen" role="region" aria-labelledby="stop-voicen-btn">
+              <div class="stop-panel" id="stop-voicen">
                 <p class="stop-when">Nov 2024 – Jun 2025 · Solo</p>
                 <h3>A reading app, from idea to both app stores</h3>
                 <p>
@@ -460,12 +463,12 @@
                 <span class="stop-year">2025</span>
                 <span class="stop-name">TUM, Heilbronn</span>
               </button>
-              <div class="stop-panel" id="stop-tum" role="region" aria-labelledby="stop-tum-btn">
+              <div class="stop-panel" id="stop-tum">
                 <p class="stop-when">Apr 2025 – present · Heilbronn, Germany</p>
                 <h3>M.Sc. Management &amp; Digital Technology</h3>
                 <p>
                   A master's that mixes management with technology. Current grade 1.3. In my first
-                  semester I went deeper into Python in a Python and advanced data science course:
+                  semester on campus I went deeper into Python in a Python and advanced data science course:
                   pandas, NumPy and the classical machine learning models, ending in
                   <a href="#airline">a team project on airline passenger satisfaction</a>.
                 </p>
@@ -478,7 +481,7 @@
                 <span class="stop-year">2025</span>
                 <span class="stop-name">KEYZ</span>
               </button>
-              <div class="stop-panel" id="stop-keyz" role="region" aria-labelledby="stop-keyz-btn">
+              <div class="stop-panel" id="stop-keyz">
                 <p class="stop-when">Oct 2025 – present · Co-founder &amp; tech lead</p>
                 <h3>Software for hotel teams</h3>
                 <p>
@@ -493,7 +496,7 @@
                 <span class="stop-year">2026</span>
                 <span class="stop-name">Deep into AI</span>
               </button>
-              <div class="stop-panel" id="stop-projects" role="region" aria-labelledby="stop-projects-btn">
+              <div class="stop-panel" id="stop-projects">
                 <p class="stop-when">2026 · Courses and team projects at TUM</p>
                 <h3>Learning how the models work, then building with them</h3>
                 <p>
@@ -520,7 +523,7 @@
                 <span class="stop-year">Now</span>
                 <span class="stop-name">Next stop?</span>
               </button>
-              <div class="stop-panel" id="stop-now" role="region" aria-labelledby="stop-now-btn">
+              <div class="stop-panel" id="stop-now">
                 <p class="stop-when">Where I'm headed</p>
                 <h3>Building things that help people</h3>
                 <p>
@@ -549,33 +552,33 @@
       <div class="wrap">
         <div class="section-head">
           <h2 id="skills-title" class="section-title">What I work with</h2>
-          <p class="section-lead">The languages and tools I use day to day.</p>
+          <p class="section-lead">The languages and tools I've built with, most used first.</p>
         </div>
         <dl class="skills-list">
           <div class="skill-row">
             <dt>Languages</dt>
             <dd><ul>
-              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>Kotlin</li><li>Java</li><li>HTML / CSS</li><li>R</li>
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>HTML / CSS</li><li>Java</li><li>R</li><li>Kotlin</li>
             </ul></dd>
           </div>
           <div class="skill-row">
             <dt>AI &amp; machine learning</dt>
             <dd><ul>
               <li>LLM evaluation</li><li>Agents</li><li>Claude, OpenAI and Gemini APIs</li><li>PyTorch</li>
-              <li>Hugging Face</li><li>scikit-learn</li><li>pandas</li><li>NumPy</li><li>Ollama</li>
+              <li>Hugging Face</li><li>scikit-learn</li><li>XGBoost</li><li>TensorFlow</li><li>pandas</li><li>NumPy</li><li>Ollama</li>
             </ul></dd>
           </div>
           <div class="skill-row">
             <dt>Mobile &amp; frontend</dt>
             <dd><ul>
-              <li>React Native</li><li>Expo</li><li>React</li><li>Next.js</li><li>WatermelonDB</li><li>Playwright</li>
+              <li>React Native</li><li>Expo</li><li>React</li><li>Vite</li><li>Next.js</li><li>WatermelonDB</li><li>Playwright</li>
             </ul></dd>
           </div>
           <div class="skill-row">
             <dt>Backend &amp; cloud</dt>
             <dd><ul>
               <li>Django</li><li>Flask</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
-              <li>Google Cloud</li><li>Supabase</li><li>Firebase</li><li>AWS</li><li>Azure</li><li>GitHub Actions</li>
+              <li>Google Cloud</li><li>Firebase</li><li>Supabase</li><li>Azure</li><li>GitHub Actions</li>
             </ul></dd>
           </div>
         </dl>
@@ -837,13 +840,21 @@
         var btn = document.createElement("button");
         btn.type = "button";
         btn.className = "media-toggle";
-        btn.setAttribute("aria-label", "Pause demo");
-        btn.textContent = "Pause";
+        function sync() {
+          btn.textContent = v.paused ? "Play" : "Pause";
+          btn.setAttribute("aria-label", v.paused ? "Play demo" : "Pause demo");
+        }
         btn.addEventListener("click", function () {
-          if (v.paused) { v.play(); } else { v.pause(); }
+          if (v.paused) {
+            var started = v.play();
+            if (started && started.catch) { started.catch(sync); }
+          } else {
+            v.pause();
+          }
         });
-        v.addEventListener("play", function () { btn.textContent = "Pause"; btn.setAttribute("aria-label", "Pause demo"); });
-        v.addEventListener("pause", function () { btn.textContent = "Play"; btn.setAttribute("aria-label", "Play demo"); });
+        v.addEventListener("play", sync);
+        v.addEventListener("pause", sync);
+        sync();
         var wrap = document.createElement("div");
         wrap.className = "media-frame";
         v.parentNode.insertBefore(wrap, v);
