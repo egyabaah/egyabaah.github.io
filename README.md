@@ -16,8 +16,6 @@ Then open http://127.0.0.1:8791/.
 
 ## Still to do
 
-- [ ] Add the Android GUI agent's code link once that repository is public (a TODO comment in
-      `index.html`).
 - [ ] Retake the Voicen reader and library screenshots with a public-domain book, then show all
       three phones again.
 - [ ] Optional: add a CV at `cv.pdf` and link it in the header and footer.
