@@ -101,6 +101,7 @@ h1, h2, h3 { line-height: 1.1; letter-spacing: -0.03em; }
 a { color: inherit; }
 
 section[id] { scroll-margin-top: 5rem; }
+article[id] { scroll-margin-top: 6rem; }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 
@@ -334,6 +335,7 @@ section[id] { scroll-margin-top: 5rem; }
   font-size: clamp(1.05rem, 1.6vw, 1.15rem);
 }
 .section-head { margin-bottom: clamp(2rem, 4vw, 3rem); }
+.section-head-next { margin-top: clamp(3.5rem, 8vw, 5.5rem); }
 
 /* ---------- Project cards ---------- */
 .card {
@@ -507,7 +509,7 @@ section[id] { scroll-margin-top: 5rem; }
 
 .mini-grid {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.25rem;
 }
 @media (min-width: 52rem) {
@@ -538,6 +540,63 @@ section[id] { scroll-margin-top: 5rem; }
   background: var(--card);
 }
 
+/* an app screen at the top of a card, cut off at the bottom edge */
+.mini-shot {
+  --pad: clamp(1.4rem, 3vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) 1.5rem;
+  padding: 1.75rem 1.25rem 1.1rem;
+  border-bottom: 1px solid var(--line);
+  border-radius: calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0 0;
+  background: var(--raise);
+}
+.mini-shot-frame { flex: 1 1 auto; height: 22rem; min-height: 0; overflow: hidden; }
+.mini-shot img {
+  display: block;
+  width: min(17rem, 100%);
+  height: auto;
+  margin: 0 auto;
+  border: 5px solid #0a0a0a;
+  border-radius: 1.9rem;
+}
+.mini-shot figcaption {
+  margin: 1rem auto 0;
+  max-width: 24rem;
+  color: var(--dim);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* the two main cards sit under each other, each in two columns */
+@media (min-width: 52rem) {
+  .main-stack { grid-template-columns: minmax(0, 1fr); }
+  .main-stack > .mini-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 3rem;
+    align-content: start;
+  }
+  .main-stack > .mini-card > * { grid-column: 1; }
+  /* the last row takes the spare height, so a tall right side does not stretch the badge and tags */
+  .main-stack > .mini-card:has(.mini-side) { grid-template-rows: repeat(5, auto) 1fr; }
+  .main-stack .mini-side { grid-column: 2; grid-row: 1 / span 6; }
+  .main-stack .mini-side .mini-summary { margin-top: 0; }
+  .main-stack .mini-side .points { margin-bottom: 0; }
+  .main-stack .mini-shot {
+    grid-column: 2;
+    grid-row: 1 / span 8;
+    margin: calc(-1 * var(--pad)) calc(-1 * var(--pad)) calc(-1 * var(--pad)) 0;
+    padding-top: 2.25rem;
+    border-bottom: 0;
+    border-left: 1px solid var(--line);
+    border-radius: 0 calc(var(--radius) - 1px) calc(var(--radius) - 1px) 0;
+    contain: size;
+  }
+  .main-stack .mini-shot-frame { height: auto; }
+}
+
+.mini-card h3,
 .mini-card h4 {
   margin-top: 0;
   font-size: clamp(1.25rem, 2.2vw, 1.45rem);
@@ -560,6 +619,7 @@ section[id] { scroll-margin-top: 5rem; }
 }
 .metrics-row dd { margin: 0.4rem 0 0; color: var(--soft); font-size: 0.88rem; line-height: 1.4; }
 
+.main-stack .metrics-row { margin-top: 1.1rem; }
 .mini-summary { margin-top: 1.1rem; color: var(--soft); font-size: 0.96rem; line-height: 1.55; }
 .mini-card .points { margin: 1rem 0 1.35rem; font-size: 0.93rem; }
 
