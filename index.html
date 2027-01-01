@@ -300,6 +300,7 @@
                   server before a case reaches any model, and if the filter cannot run, nothing is sent.</li>
                 <li>Wrote the scoring that compares the models on accuracy, speed and cost, and worked
                   on the prompts.</li>
+                <li>Set up the automated checks on GitHub Actions and the Playwright tests.</li>
               </ul>
               <p class="card-links">
                 <a href="https://pct-evaluator.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
@@ -321,10 +322,12 @@
               Two new modules for a company's live operations platform. Built in a team of four.
             </p>
             <ul class="points">
-              <li>A view that flags customers who may be about to leave.</li>
-              <li>Moved its calculation out of the page and into a nightly worker, so the page only
-                reads saved results.</li>
-              <li>Internal messaging where each site only sees its own conversations.</li>
+              <li>A view that flags customers who may be about to leave, now calculated every night
+                instead of on each page load.</li>
+              <li>Internal messaging where permissions are checked and each site only sees its own
+                conversations.</li>
+              <li>Wrote a formal change request for each module, then built it in steps with code
+                review, audit logs, unit tests and Playwright browser tests.</li>
             </ul>
             <dl class="metrics-row">
               <div><dt>19 s → 0.03 s</dt><dd>page load time, on test data</dd></div>
@@ -347,25 +350,6 @@
             </ul>
             <dl class="metrics-row">
               <div><dt>0.62 vs 0.60</dt><dd>AUC: metadata vs video content</dd></div>
-            </dl>
-          </article>
-
-          <article class="mini-card" id="airline" aria-labelledby="p-airline">
-            <p class="badge badge-team">Team project</p>
-            <h4 id="p-airline">Which airline passengers leave unhappy?</h4>
-            <p class="card-meta">TUM · Dec 2025 – Jan 2026</p>
-            <ul class="tags" aria-label="Stack"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>TensorFlow</li></ul>
-            <p class="mini-summary">
-              Five models trained on about 130,000 passenger survey answers to predict who leaves
-              dissatisfied, and which services matter most. My first real machine learning project.
-            </p>
-            <ul class="points">
-              <li>Did the data exploration, including a multicollinearity check, and replaced our
-                manual preprocessing with a scikit-learn pipeline.</li>
-              <li>Built the random forest, the best of the five models, and fixed our neural network.</li>
-            </ul>
-            <dl class="metrics-row">
-              <div><dt>0.994</dt><dd>ROC-AUC for the random forest</dd></div>
             </dl>
           </article>
 
@@ -490,7 +474,7 @@
                   A master's that mixes management with technology. Current grade 1.3. In my first
                   semester on campus I went deeper into Python in a Python and advanced data science course:
                   pandas, NumPy and the classical machine learning models, ending in
-                  <a href="#airline">a team project on airline passenger satisfaction</a>.
+                  a team project on airline passenger satisfaction.
                 </p>
                 <p>I am also in the TUM Venture Lab Student Tech Track.</p>
               </div>
@@ -573,14 +557,14 @@
           <div class="skill-row">
             <dt>Languages</dt>
             <dd><ul>
-              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>HTML / CSS</li><li>Java</li><li>R</li><li>Kotlin</li>
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li><li>HTML / CSS</li><li>Java</li><li>R</li>
             </ul></dd>
           </div>
           <div class="skill-row">
             <dt>AI &amp; machine learning</dt>
             <dd><ul>
               <li>LLM evaluation</li><li>Agents</li><li>Claude, OpenAI and Gemini APIs</li><li>PyTorch</li>
-              <li>Hugging Face</li><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>NumPy</li><li>Ollama</li><li>TensorFlow</li>
+              <li>Hugging Face</li><li>scikit-learn</li><li>XGBoost</li><li>pandas</li><li>NumPy</li><li>Ollama</li>
             </ul></dd>
           </div>
           <div class="skill-row">
