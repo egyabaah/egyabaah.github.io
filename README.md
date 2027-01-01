@@ -29,6 +29,8 @@ Then open http://127.0.0.1:8791/.
   converted to H.264 (blank first 0.2 s cut); `pct-walkthrough-poster.jpg` is its frame at 15.2 s.
 - `assets/voicen-voices.jpg`: an Android screenshot of Voicen's voice picker, with the status bar
   and system navigation bar cropped off.
+- `assets/ugpartner-planner.png`: a UG Partner store screenshot of the grade planner, with the
+  metadata removed.
 - `assets/emmanuel.jpg` (portrait, wide screens), `emmanuel-face.jpg` (headshot, phones and the
   home-screen icon) and `og-image.jpg` (1200 × 630 link preview): crops of my own photo, with the
   photo metadata removed.

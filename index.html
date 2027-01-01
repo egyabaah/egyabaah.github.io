@@ -51,7 +51,7 @@
       <div class="nav-right">
         <nav id="site-nav" class="nav-menu" aria-label="Main">
           <ul>
-            <li><a href="#work">Work</a></li>
+            <li><a href="#work">Projects</a></li>
             <li><a href="#journey">Journey</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a class="nav-cta" href="#contact">Contact</a></li>
@@ -113,13 +113,158 @@
     </section>
 
     <!-- Work -->
-    <section class="work" id="work" aria-labelledby="work-title">
+    <section class="work" id="work" aria-label="Projects">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="work-title" class="section-title">Public projects</h2>
+          <h2 class="section-title">My main work</h2>
+        </div>
+        <div class="mini-grid main-stack">
+          <article class="mini-card" id="keyz" aria-labelledby="p-keyz">
+            <p class="badge badge-founder">Co-founder</p>
+            <h3 id="p-keyz">KEYZ</h3>
+            <p class="card-meta">Tech lead · Oct 2025 – present · supported by Campus Founders and TUM Venture Labs</p>
+            <ul class="tags" aria-label="Stack"><li>React Native</li><li>React</li><li>Vite</li><li>Google Cloud</li><li>Firebase</li><li>PostgreSQL</li></ul>
+            <div class="mini-side">
+              <p class="mini-summary">
+                One platform for hotel teams to hand out tasks, talk in real time and see what is
+                happening, on web, mobile and smartwatch.
+              </p>
+              <ul class="points">
+                <li>Lead the web app, the mobile app and the backend on Google Cloud.</li>
+                <li>Built the real-time updates, so a task assigned on the web shows up on a
+                  colleague's phone without refreshing.</li>
+                <li>Built the team chat for web and mobile, so staff can talk about the work in one
+                  place instead of in scattered messages.</li>
+              </ul>
+            </div>
+            <p class="card-links">
+              <a href="https://keyz-tech.com/" target="_blank" rel="noopener noreferrer">keyz-tech.com <span aria-hidden="true">↗</span></a>
+            </p>
+          </article>
+
+          <article class="mini-card" id="ugpartner" aria-labelledby="p-ug">
+            <figure class="mini-shot">
+              <div class="mini-shot-frame">
+                <img src="assets/ugpartner-planner.png" width="332" height="720" loading="lazy" decoding="async"
+                     alt="UG Partner grade planner: a table of the grades a student needs next semester to graduate with First Class.">
+              </div>
+              <figcaption>The grade planner: which grades you need next semester to graduate with the class you want.</figcaption>
+            </figure>
+            <p class="badge badge-founder">Founder</p>
+            <h3 id="p-ug">UG Partner</h3>
+            <p class="card-meta">Founder &amp; developer · Mar 2022 – Oct 2024 · now retired</p>
+            <ul class="tags" aria-label="Stack"><li>React Native</li><li>Expo</li><li>Firebase</li><li>SQLCipher</li></ul>
+            <p class="mini-summary">
+              A study app for University of Ghana students: past exam papers that work offline, a GPA
+              calculator and campus timetables.
+            </p>
+            <dl class="metrics-row">
+              <div><dt>50,000+</dt><dd>downloads</dd></div>
+            </dl>
+            <ul class="points">
+              <li>Grew it to 15,000+ monthly users and #7 in Education on the Ghana App Store.</li>
+              <li>Cut the Android crash rate from 23.4% to 0.54%. Deleted data was never really removed
+                from the phone, so storage filled up until the app crashed. I moved the app's storage from
+                MMKV to an encrypted SQLCipher database.</li>
+            </ul>
+            <p class="card-links">
+              <a href="https://github.com/egyabaah/FGPACalculator_webapp" target="_blank" rel="noopener noreferrer">First web version: CS50 project, 2022 <span aria-hidden="true">↗</span></a>
+            </p>
+          </article>
         </div>
 
-        <!-- 1. PCT evaluator -->
+        <div class="section-head section-head-next">
+          <h2 class="section-title">Public projects</h2>
+        </div>
+
+        <!-- 1. Voicen -->
+        <article class="card card-flip" id="voicen" aria-labelledby="p-voicen">
+          <div class="card-media media-voicen">
+            <figure>
+              <div class="screens">
+                <img class="screen screen-front" src="assets/voicen-voices.jpg" width="591" height="1152" loading="lazy" decoding="async"
+                     alt="Voice picker listing languages and accents, with offline voices marked.">
+              </div>
+              <figcaption>The voice picker: natural cloud voices and offline voices, in many languages and accents.</figcaption>
+            </figure>
+          </div>
+          <div class="card-body">
+            <p class="badge badge-solo">Solo project</p>
+            <h3 id="p-voicen">Voicen</h3>
+            <p class="card-meta">Nov 2024 – Dec 2025</p>
+            <ul class="tags" aria-label="Stack">
+              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Azure Speech</li><li>WatermelonDB</li>
+            </ul>
+            <p class="summary">
+              An app that reads PDFs, text files and web pages out loud and highlights each word as
+              it goes. It works offline, and it is on Google Play, with 500+ downloads, and the App Store.
+            </p>
+
+            <h4>What went into it</h4>
+            <ul class="points">
+              <li>Long PDFs load a few pages at a time, so a whole book does not run the phone out of
+                memory.</li>
+              <li>Two kinds of voices: natural cloud voices from Azure, and voices on the phone for
+                when you are offline. Reading keeps going with the screen locked.</li>
+              <li>Offline sync, scanning paper pages with the camera, subscriptions and crash
+                reports, plus a lot of native build fixing to keep it all compiling.</li>
+            </ul>
+
+            <p class="card-links">
+              <a href="https://play.google.com/store/apps/details?id=com.manny.voicen" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a>
+              <a href="https://apps.apple.com/app/voicen-ai-text-to-speech/id6743101399" target="_blank" rel="noopener noreferrer">App Store <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/egyabaah/voicen-public" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. Android GUI agent -->
+        <article class="card" id="agent" aria-labelledby="p-agent">
+          <div class="card-media media-agent">
+            <figure>
+              <video class="demo-video" src="assets/android-gui-agent.mp4" poster="assets/android-gui-agent-still.png"
+                     width="300" height="668" autoplay muted loop playsinline preload="none"
+                     aria-label="The agent opens Markor, names a new file, types a note and saves it."></video>
+              <figcaption>Creating a note in Markor, 8 steps. Sped up 2.5×.</figcaption>
+            </figure>
+          </div>
+          <div class="card-body">
+            <p class="badge badge-team">Team project</p>
+            <h3 id="p-agent">Android GUI Agent</h3>
+            <p class="card-meta">TUM · Oct 2026</p>
+            <ul class="tags" aria-label="Stack">
+              <li>Python</li><li>Claude API</li><li>AndroidWorld</li><li>Ollama</li>
+            </ul>
+            <p class="summary">
+              An agent that uses Android apps on its own. At every step it looks at a screenshot and
+              the list of things on screen, picks one tap or keystroke, and does it. Google's
+              AndroidWorld benchmark then checks whether the task really got done.
+            </p>
+
+            <h4>Contributions</h4>
+            <ul class="points">
+              <li>Gave it a memory of earlier steps, a list of what is still left to do, and a
+                check that questions it when it says it is done without proof.</li>
+              <li>Added two harder tasks and got it through them: planning a route through several towns
+                in OsmAnd, and copying expenses from one app to another.</li>
+              <li>Fixed the small things that break agents on a real screen: taps during animations,
+                lost accents when typing, buttons with no label.</li>
+              <li>In the last round, a small local model (Qwen3-VL 4B) passed 8 of 9 runs of the three
+                simpler tasks. It did not manage the two harder ones.</li>
+            </ul>
+
+            <dl class="numbers">
+              <div><dt>21 → 23</dt><dd>of 24 runs passed, before and after my changes: same Mac, animations off</dd></div>
+              <div><dt>17 / 19</dt><dd>scored runs passed in my later tests, on new variations of five tasks</dd></div>
+              <div><dt>~$2.90</dt><dd>API cost for 50 development runs</dd></div>
+            </dl>
+            <p class="card-links">
+              <a href="https://github.com/egyabaah/android-gui-agent" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+            </p>
+          </div>
+        </article>
+
+        <!-- 3. PCT evaluator -->
         <article class="card card-wide" id="pct" aria-labelledby="p-pct">
           <div class="card-media media-pct">
             <figure>
@@ -163,134 +308,9 @@
           </div>
         </article>
 
-        <!-- 2. Android GUI agent -->
-        <article class="card" id="agent" aria-labelledby="p-agent">
-          <div class="card-media media-agent">
-            <figure>
-              <video class="demo-video" src="assets/android-gui-agent.mp4" poster="assets/android-gui-agent-still.png"
-                     width="300" height="668" autoplay muted loop playsinline preload="none"
-                     aria-label="The agent opens Markor, names a new file, types a note and saves it."></video>
-              <figcaption>Creating a note in Markor, 8 steps. Sped up 2.5×.</figcaption>
-            </figure>
-          </div>
-          <div class="card-body">
-            <p class="badge badge-team">Team project</p>
-            <h3 id="p-agent">Android GUI Agent</h3>
-            <p class="card-meta">TUM · Oct 2026</p>
-            <ul class="tags" aria-label="Stack">
-              <li>Python</li><li>Claude API</li><li>AndroidWorld</li><li>Ollama</li>
-            </ul>
-            <p class="summary">
-              An agent that uses Android apps on its own. At every step it looks at a screenshot and
-              the list of things on screen, picks one tap or keystroke, and does it. Google's
-              AndroidWorld benchmark then checks whether the task really got done.
-            </p>
-
-            <h4>Contributions</h4>
-            <ul class="points">
-              <li>Gave it a memory of earlier steps, a list of what is still left to do, and a final
-                check, so it stops saying "done" too early.</li>
-              <li>Got it through harder tasks it had never seen, like planning a route through several
-                towns in OsmAnd and copying expenses from one app to another.</li>
-              <li>Fixed the small things that break agents on a real screen: taps during animations,
-                lost accents when typing, buttons with no label. It also runs on local models.</li>
-            </ul>
-
-            <dl class="numbers">
-              <div><dt>24 / 24</dt><dd>runs passed in the final course study</dd></div>
-              <div><dt>17 / 19</dt><dd>passed on fresh random tasks afterwards</dd></div>
-              <div><dt>~$2.90</dt><dd>API cost for 50 development runs</dd></div>
-            </dl>
-            <p class="card-links">
-              <a href="https://github.com/egyabaah/android-gui-agent" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-        </article>
-
-        <!-- 3. Voicen -->
-        <article class="card card-flip" id="voicen" aria-labelledby="p-voicen">
-          <div class="card-media media-voicen">
-            <figure>
-              <div class="screens">
-                <img class="screen screen-front" src="assets/voicen-voices.jpg" width="591" height="1152" loading="lazy" decoding="async"
-                     alt="Voice picker listing languages and accents, with offline voices marked.">
-              </div>
-              <figcaption>The voice picker: natural cloud voices and offline voices, in many languages and accents.</figcaption>
-            </figure>
-          </div>
-          <div class="card-body">
-            <p class="badge badge-solo">Solo project</p>
-            <h3 id="p-voicen">Voicen</h3>
-            <p class="card-meta">Nov 2024 – Jun 2025</p>
-            <ul class="tags" aria-label="Stack">
-              <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Azure Speech</li><li>WatermelonDB</li>
-            </ul>
-            <p class="summary">
-              An app that reads PDFs, text files and web pages out loud and highlights each word as
-              it goes. It works offline, and it is on Google Play, with 500+ downloads, and the App Store.
-            </p>
-
-            <h4>What went into it</h4>
-            <ul class="points">
-              <li>Long PDFs load a few pages at a time, so a whole book does not run the phone out of
-                memory.</li>
-              <li>Two kinds of voices: natural cloud voices from Azure, and voices on the phone for
-                when you are offline. Reading keeps going with the screen locked.</li>
-              <li>Offline sync, scanning paper pages with the camera, subscriptions and crash
-                reports, plus a lot of native build fixing to keep it all compiling.</li>
-            </ul>
-
-            <p class="card-links">
-              <a href="https://play.google.com/store/apps/details?id=com.manny.voicen" target="_blank" rel="noopener noreferrer">Google Play <span aria-hidden="true">↗</span></a>
-              <a href="https://apps.apple.com/app/voicen-ai-text-to-speech/id6743101399" target="_blank" rel="noopener noreferrer">App Store <span aria-hidden="true">↗</span></a>
-              <a href="https://github.com/egyabaah/voicen-public" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
-            </p>
-          </div>
-        </article>
-
         <!-- Smaller projects -->
         <h3 class="work-subhead">More of my work</h3>
         <div class="mini-grid">
-          <article class="mini-card" id="keyz" aria-labelledby="p-keyz">
-            <p class="badge badge-founder">Co-founder</p>
-            <h4 id="p-keyz">KEYZ</h4>
-            <p class="card-meta">Tech lead · Oct 2025 – present</p>
-            <ul class="tags" aria-label="Stack"><li>React Native</li><li>React</li><li>Vite</li><li>Google Cloud</li><li>Firebase</li><li>PostgreSQL</li></ul>
-            <p class="mini-summary">
-              One platform for hotel teams to hand out tasks, talk in real time and see what is
-              happening, on web, mobile and smartwatch.
-            </p>
-            <ul class="points">
-              <li>I lead the web app, the mobile app and the backend on Google Cloud.</li>
-              <li>Supported by Campus Founders and TUM Venture Labs.</li>
-            </ul>
-            <p class="card-links">
-              <a href="https://keyz-tech.com/" target="_blank" rel="noopener noreferrer">keyz-tech.com <span aria-hidden="true">↗</span></a>
-            </p>
-          </article>
-
-          <article class="mini-card" id="ugpartner" aria-labelledby="p-ug">
-            <p class="badge badge-founder">Founder</p>
-            <h4 id="p-ug">UG Partner</h4>
-            <p class="card-meta">Founder &amp; developer · Mar 2022 – Oct 2024</p>
-            <ul class="tags" aria-label="Stack"><li>React Native</li><li>Expo</li><li>Firebase</li><li>SQLCipher</li></ul>
-            <p class="mini-summary">
-              A study app for University of Ghana students: past exam papers that work offline, a GPA
-              calculator and campus timetables.
-            </p>
-            <ul class="points">
-              <li>Grew it to 15,000+ monthly users and #7 in Education on the Ghana App Store.</li>
-              <li>Cut the Android crash rate from 23.4% to 0.54% by moving its storage to an
-                encrypted database.</li>
-            </ul>
-            <dl class="metrics-row">
-              <div><dt>50,000+</dt><dd>downloads</dd></div>
-            </dl>
-            <p class="card-links">
-              <a href="https://github.com/egyabaah/FGPACalculator_webapp" target="_blank" rel="noopener noreferrer">First version: CS50 project, 2022 <span aria-hidden="true">↗</span></a>
-            </p>
-          </article>
-
           <article class="mini-card" id="retention" aria-labelledby="p-partner">
             <p class="badge badge-study">Project study</p>
             <h4 id="p-partner">Retention &amp; messaging for a partner firm</h4>
@@ -351,7 +371,7 @@
           <article class="mini-card" id="tinygpt" aria-labelledby="p-tinygpt">
             <p class="badge badge-study">Self-study</p>
             <h4 id="p-tinygpt">TinyGPT, from a single neuron up</h4>
-            <p class="card-meta">Sep – Dec 2026</p>
+            <p class="card-meta">Sep – Oct 2026</p>
             <ul class="tags" aria-label="Stack"><li>Python</li><li>PyTorch</li><li>Jupyter</li></ul>
             <p class="mini-summary">
               How I learned what is inside a language model: from one neuron worked out by hand to a
@@ -433,9 +453,10 @@
                 <p class="stop-when">Mar 2022 – Oct 2024 · Founder &amp; developer</p>
                 <h3>My first app with real users</h3>
                 <p>
-                  It started as a small Python grade predictor that ran in the command line. It grew
-                  into a study app for students at my own university, reached 50,000+ downloads,
-                  and taught me what happens when real people use your code on old phones.
+                  It started as a small Python grade predictor that ran in the command line. I
+                  added a web page, and it grew into a study app for students at my own university.
+                  It reached 50,000+ downloads and taught me what happens when real people use your
+                  code on old phones.
                   <a href="#ugpartner">More about it <span aria-hidden="true">↑</span></a>
                 </p>
               </div>
@@ -447,7 +468,7 @@
                 <span class="stop-name">Voicen</span>
               </button>
               <div class="stop-panel" id="stop-voicen">
-                <p class="stop-when">Nov 2024 – Jun 2025 · Solo</p>
+                <p class="stop-when">Nov 2024 – Dec 2025 · Solo</p>
                 <h3>A reading app, from idea to both app stores</h3>
                 <p>
                   I designed, built and shipped it alone: the reader, the voices, payments and
@@ -498,14 +519,10 @@
                 <p class="stop-when">2026 · Courses and team projects at TUM</p>
                 <h3>Learning how the models work, then building with them</h3>
                 <p>
-                  This year my courses took me from CNNs, RNNs and LSTMs up to transformers and
-                  attention in detail, then into how language models are built: pretraining,
-                  mid-training, fine-tuning, RLHF, distillation and mixture-of-experts models. They
-                  also covered retrieval-augmented generation: chunking, both traditional and
-                  contextual, and search by keywords, by meaning, or both. To really understand it, I
-                  coded along with Andrej Karpathy's neural network videos, then practised with
-                  guided exercises up to <a href="#tinygpt">a small GPT of my own</a>. Alongside that, I worked on four
-                  team projects:
+                  This year I learned how neural networks work, up to the transformers behind
+                  today's language models, how those models are trained, and how to connect them to
+                  your own documents. To really understand it, I coded along with Andrej Karpathy's
+                  videos, up to <a href="#tinygpt">a small GPT</a>. I also worked on four team projects:
                 </p>
                 <ul class="stop-list">
                   <li><a href="#pct">PCT evaluator</a>, with Thermo Fisher Scientific (July)</li>
@@ -528,7 +545,7 @@
                 <p>
                   The work I am proudest of made something easier for someone: one place for hotel
                   teams to work together, past papers for students, a voice for people who would rather
-                  listen than read, a second opinion before stopping antibiotics. I want
+                  listen than read, a way to check AI answers before doctors rely on them. I want
                   to keep doing that, with AI where it really helps and plain good software where it
                   does not.
                 </p>
@@ -539,9 +556,7 @@
 
         <p class="road-end">
           <strong>None of these roads was straight, and none took the same time.</strong>
-          Each one, long or short, winding or not, taught me something. The destination, for me,
-          is being a little better today than I was yesterday, and putting that into whatever
-          I am building.
+          Each one, long or short, winding or not, taught me something.
         </p>
       </div>
     </section>
@@ -576,8 +591,8 @@
           <div class="skill-row">
             <dt>Backend &amp; cloud</dt>
             <dd><ul>
-              <li>Django</li><li>Flask</li><li>Node.js</li><li>PostgreSQL</li><li>Docker</li>
-              <li>Google Cloud</li><li>Firebase</li><li>Supabase</li><li>Azure</li><li>GitHub Actions</li>
+              <li>Node.js</li><li>Flask</li><li>Django</li><li>Google Cloud</li><li>Firebase</li>
+              <li>Supabase</li><li>Azure</li><li>PostgreSQL</li><li>Docker</li><li>GitHub Actions</li>
             </ul></dd>
           </div>
         </dl>
